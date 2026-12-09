@@ -1,20 +1,48 @@
-# From Fragmentation to Coherence — knowledge-network code and data
+# From Fragmentation to Coherence — data and code
 
-Analysis code, coded data and reliability materials for the paper
+Code, coded data and reliability materials for
 
 > **From Fragmentation to Coherence: A Network-Topology Framework for Cross-Course
 > Knowledge Links in Undergraduate Mathematics for Network and Information
 > Engineering Programmes**
 
-The repository contains no student data. It contains one expert-coded knowledge
-graph of an undergraduate mathematics provision (170 knowledge points, 235
-dependency links, 11 courses, 4 programmes), the twelve engineering problems used
-as demand sub-graphs, the fourteen candidate cross-course links, the selection
-procedure, and the inter-coder reliability study.
+<a id="contents"></a>
+## 📋 Contents
 
-Everything reported in the paper is reproduced by one command.
+- [🔍 Overview](#overview)
+- [🚀 Quick start](#quick-start)
+- [📖 Usage](#usage)
+- [📄 License](#license)
+- [📚 Citation](#citation)
 
-## Quick start
+<a id="overview"></a>
+## 🔍 Overview
+
+The repository holds one expert-coded knowledge graph of an undergraduate
+mathematics provision — 170 knowledge points, 235 dependency links, 11 courses,
+4 programmes — together with the twelve engineering problems used as demand
+sub-graphs, the fourteen candidate cross-course links, the selection procedure and
+the inter-coder reliability study.
+
+Nothing here is student data. Everything reported in the paper is reproduced by a
+single command, and `check_results.py` re-derives the topology from the CSVs with
+its own breadth-first search, so a silent drift between code and paper fails the
+run instead of passing quietly.
+
+Three numbers are worth checking first:
+
+| Quantity | Value |
+|---|---|
+| Cross-course share of the 235 dependency links | 34 (14.5%) |
+| Mean distance over the twelve problems, before → after eight links | 5.2275 → 3.9788 (−23.9%) |
+| Cross-course share within a single programme's induced sub-graph | 10.0–11.6%, below the aggregate |
+
+The third row is the paper's methodological point: the aggregate network is better
+connected than any student's network, because it contains paths through courses
+that no single programme requires together.
+
+<a id="quick-start"></a>
+## 🚀 Quick start
 
 ```bash
 python -m pip install -r requirements.txt
@@ -22,22 +50,20 @@ python run_all.py            # full run, about 20 s on a laptop
 python run_all.py --quick    # skips the two exhaustive checks, about 12 s
 ```
 
-Expected final line: `All steps passed in ... s.` and
-`All checks passed.` from `check_results.py`.
-
-`check_results.py` does not import the analysis scripts. It re-derives the
-topology from `data/edges.csv` with its own breadth-first search and compares the
-result with the values printed in the manuscript, so a silent drift between code
-and paper fails the run instead of passing quietly.
+Expected final lines: `All steps passed in ... s.` and, from `check_results.py`,
+`All checks passed.`
 
 Requirements: Python 3.9+ (tested on 3.13), `matplotlib` and `numpy` for the
 figures. Everything else is the standard library.
 
-## What is here
+<a id="usage"></a>
+## 📖 Usage
+
+### What is here
 
 | Path | Contents |
 |---|---|
-| `knowledge_graph/graph_def.py` | The coded graph as Python literals: knowledge points, prerequisite edges, cross-course edges, the twelve problems, the candidate links. This is the primary source; every CSV below is generated from it. |
+| `knowledge_graph/graph_def.py` | The coded graph as Python literals: knowledge points, prerequisite edges, cross-course edges, the twelve problems, the candidate links. Primary source; every CSV below is generated from it. |
 | `knowledge_graph/graph_data.json` | Node metadata in JSON form (id, course, semester, Chinese name, kind). |
 | `data/knowledge_points.csv` | 170 knowledge points: id, course, semester, name. |
 | `data/edges.csv` | 235 coded dependency edges with their type (within-course / cross-course). |
@@ -46,11 +72,11 @@ figures. Everything else is the standard library.
 | `data/case_distances.csv` | Per-problem mean topological distance before and after the eight selected links. |
 | `data/programme_matrix.csv` | Which programme takes which of the eleven courses. |
 | `data/programme_subgraphs.csv` | Programme-induced sub-graphs plus the aggregate: nodes, edges, cross-course share, mean distance, diameter. |
-| `scripts/` | One script per analysis block (see the map below). |
+| `scripts/` | One script per analysis block (map below). |
 | `coding_study/` | Reliability study: codebook, sampled pairs, three code sets, κ script. |
 | `figs/` | Figure 1 (supply graph with candidates overlaid) and Figure 2 (per-problem distances). |
 
-Script map:
+### Scripts
 
 | Script | Produces |
 |---|---|
@@ -66,23 +92,11 @@ Script map:
 | `scripts/make_figures.py` | `figs/*.png` |
 | `coding_study/fleiss_kappa.py` | Fleiss' κ for the four labels, the binary decision and the kind of connection, with bootstrap confidence intervals |
 
-## The three numbers to check first
-
-| Quantity | Value | Checked by |
-|---|---|---|
-| Cross-course share of the 235 dependency links | 34 (14.5%) | `check_results.py` |
-| Mean distance over the twelve problems, before → after eight links | 5.2275 → 3.9788 (−23.9%) | `check_results.py` |
-| Cross-course share within a single programme's induced sub-graph | 10.0–11.6%, below the aggregate | `check_results.py` |
-
-The last row is the paper's methodological point: the aggregate network is better
-connected than any student's network, because it contains paths through courses
-that no single programme requires together.
-
-## Reliability study
+### Reliability study
 
 `coding_study/sample_pairs.csv` holds the 60 sampled pairs with the three
-completed code sets (`coder_1` … `coder_3`). The columns carry the knowledge-point
-ids only; `name_a`/`name_b` in `sample_pairs_named.csv` are the readable labels.
+completed code sets (`coder_1` … `coder_3`). The columns carry knowledge-point ids
+only; `sample_pairs_named.csv` adds the readable labels.
 
 ```bash
 python coding_study/fleiss_kappa.py      # writes kappa_results.md and .json
@@ -96,15 +110,15 @@ To collect a fresh round, `scripts/export_data.py` writes
 `coding_study/sample_pairs_template.csv` — labels blank, no frame column, so that
 coders cannot see whether the graph already contains the edge. Each coder fills
 only their own column. `merge_coder_files.py` merges three separate files by
-`pair_id` and refuses unknown labels; `make_named_pairs.py` adds readable names
-for coders who prefer titles to ids.
+`pair_id` and refuses unknown labels; `make_named_pairs.py` adds readable names for
+coders who prefer titles to ids.
 
-## Data notes
+### Data notes
 
 - Course codes: `MA` Advanced Mathematics, `LA` Linear Algebra, `PR` Probability
   and Statistics, `FUN` Complex Analysis, `OPT` Optimization, `MAT` Matrix
-  Analysis, `STO` Stochastic Processes, `NUM` Numerical Methods, `GRP` Graph
-  Theory and Network Optimization, `INF` Information Theory, `MLM` Mathematical
+  Analysis, `STO` Stochastic Processes, `NUM` Numerical Methods, `GRP` Graph Theory
+  and Network Optimization, `INF` Information Theory, `MLM` Mathematical
   Foundations of Artificial Intelligence.
 - Knowledge points are textbook sections. `name` is in Chinese because the coded
   material is; the ids are language-neutral and are what the paper refers to.
@@ -114,8 +128,14 @@ for coders who prefer titles to ids.
   nor the objective.
 - Distances are computed on the undirected graph induced by the coded edges.
 
-## License and citation
+<a id="license"></a>
+## 📄 License
 
 Code: MIT (`LICENSE`). Data, codebook and coding sheets: CC BY 4.0
-(`LICENSE-DATA`). See `CITATION.cff` for the citation entry; the archived snapshot
-receives a DOI on deposit.
+(`LICENSE-DATA`).
+
+<a id="citation"></a>
+## 📚 Citation
+
+See `CITATION.cff`. The archived snapshot receives a DOI on deposit; until then,
+cite the repository URL and the commit hash.
