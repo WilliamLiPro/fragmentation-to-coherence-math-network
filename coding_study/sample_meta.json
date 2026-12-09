@@ -1,0 +1,19 @@
+{
+  "n_pairs": 60,
+  "seed": 20261209,
+  "labels": [
+    "prerequisite",
+    "same-structure",
+    "tool-application",
+    "no-relation"
+  ],
+  "frames": {
+    "existing_cross": 16,
+    "existing_internal": 14,
+    "candidate_link": 8,
+    "near_miss": 14,
+    "random_non_edge": 8
+  },
+  "blinding": "raters see pair_id, both knowledge points and their courses only",
+  "note": "frames are conditioned on the current graph so that non-trivial labels can occur"
+}

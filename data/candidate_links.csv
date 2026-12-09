@@ -1,0 +1,15 @@
+source,target,selected,selection_step,loo_gain,note
+LA.5.4,PR.4.4,yes,1,0.1691,
+PR.1.4,PR.7.2,yes,2,0.2314,
+NUM.7,PR.5.2,yes,3,0.0804,
+LA.5.1,MA.12.4,yes,4,0.0635,
+LA.5.6,PR.4.4,yes,5,0.0555,
+MA.9.5,OPT.7,yes,6,0.0691,
+MA.6.3,PR.4.1,yes,7,0.0407,
+MA.9.5,OPT.6,yes,8,0.0278,
+FUN.3,MA.12.2,no,,,"definitional, never selected"
+LA.1.1,MA.10.3,no,,,
+LA.2.2,MAT.5,no,,,
+LA.5.1,PR.9.3,no,,,
+MA.10.3,PR.2.5,no,,,
+MA.5.2,MA.7.1,no,,,

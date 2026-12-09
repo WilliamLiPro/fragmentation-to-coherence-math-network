@@ -1,0 +1,845 @@
+{
+  "metadata": {
+    "seed": 20261121,
+    "random_samples": 5000,
+    "source_sha256": "c95a79fd953108489dedf359cc81f2173ddcef94cabe3d0f3021b8a8cab1fa14",
+    "interpretation": "Illustrative encoded graph; no observed student outcomes; unweighted undirected distances."
+  },
+  "network": {
+    "historical_base": {
+      "n": 170,
+      "m": 228,
+      "components": 1,
+      "cycle_rank": 59,
+      "density": 0.015871910894535327,
+      "unreachable": 0,
+      "mean_reachable": 7.848729550991995,
+      "diameter_reachable": 18,
+      "global_efficiency": 0.1734722592243425
+    },
+    "historical_aug": {
+      "n": 170,
+      "m": 249,
+      "components": 1,
+      "cycle_rank": 80,
+      "density": 0.017333797424295163,
+      "unreachable": 0,
+      "mean_reachable": 5.50316742081448,
+      "diameter_reachable": 11,
+      "global_efficiency": 0.2170594262449466
+    },
+    "baseline": {
+      "n": 170,
+      "m": 235,
+      "components": 1,
+      "cycle_rank": 66,
+      "density": 0.016359206404455272,
+      "unreachable": 0,
+      "mean_reachable": 6.368186564566655,
+      "diameter_reachable": 14,
+      "global_efficiency": 0.19527167267508375
+    },
+    "augmented": {
+      "n": 170,
+      "m": 248,
+      "components": 1,
+      "cycle_rank": 79,
+      "density": 0.017264183780020884,
+      "unreachable": 0,
+      "mean_reachable": 5.511172989906021,
+      "diameter_reachable": 11,
+      "global_efficiency": 0.21667249040552206
+    }
+  },
+  "courses": {
+    "LA": {
+      "n": 22,
+      "m": 26,
+      "components": 1,
+      "cycle_rank": 5,
+      "density": 0.11255411255411256,
+      "unreachable": 0,
+      "mean_reachable": 3.398268398268398,
+      "diameter_reachable": 7,
+      "global_efficiency": 0.3840342197485055
+    },
+    "MA": {
+      "n": 58,
+      "m": 79,
+      "components": 1,
+      "cycle_rank": 22,
+      "density": 0.04779189352692075,
+      "unreachable": 0,
+      "mean_reachable": 4.585601935874168,
+      "diameter_reachable": 9,
+      "global_efficiency": 0.2784293108249551
+    },
+    "PR": {
+      "n": 37,
+      "m": 50,
+      "components": 1,
+      "cycle_rank": 14,
+      "density": 0.07507507507507508,
+      "unreachable": 0,
+      "mean_reachable": 4.1891891891891895,
+      "diameter_reachable": 9,
+      "global_efficiency": 0.32094058344058346
+    }
+  },
+  "overwritten_pre_relations": [
+    [
+      "FUN.2",
+      "MA.12.4"
+    ],
+    [
+      "LA.3.3",
+      "PR.9.3"
+    ],
+    [
+      "LA.5.1",
+      "MAT.2"
+    ],
+    [
+      "MA.12.3",
+      "MA.3.3"
+    ],
+    [
+      "MA.3.7",
+      "NUM.4"
+    ],
+    [
+      "MA.9.2",
+      "MA.9.4"
+    ],
+    [
+      "MA.9.4",
+      "OPT.2"
+    ],
+    [
+      "MA.9.5",
+      "PR.7.2"
+    ]
+  ],
+  "rejected_cross": [
+    [
+      "FUN.3",
+      "MA.12.2"
+    ]
+  ],
+  "candidate_edges": [
+    [
+      "LA.1.1",
+      "MA.10.3"
+    ],
+    [
+      "LA.2.2",
+      "MAT.5"
+    ],
+    [
+      "LA.5.1",
+      "MA.12.4"
+    ],
+    [
+      "LA.5.1",
+      "PR.9.3"
+    ],
+    [
+      "LA.5.4",
+      "PR.4.4"
+    ],
+    [
+      "LA.5.6",
+      "PR.4.4"
+    ],
+    [
+      "MA.10.3",
+      "PR.2.5"
+    ],
+    [
+      "MA.5.2",
+      "MA.7.1"
+    ],
+    [
+      "MA.6.3",
+      "PR.4.1"
+    ],
+    [
+      "MA.9.5",
+      "OPT.6"
+    ],
+    [
+      "MA.9.5",
+      "OPT.7"
+    ],
+    [
+      "NUM.7",
+      "PR.5.2"
+    ],
+    [
+      "PR.1.4",
+      "PR.7.2"
+    ]
+  ],
+  "cases": [
+    {
+      "id": "C1",
+      "name": "MIMO 预编码矩阵优化",
+      "needs": [
+        "LA.3.2",
+        "LA.3.3",
+        "LA.5.4",
+        "MA.9.5",
+        "MAT.2",
+        "MAT.4",
+        "NUM.7",
+        "OPT.5",
+        "OPT.6",
+        "PR.1.4",
+        "PR.2.4",
+        "PR.4.4",
+        "PR.5.2"
+      ],
+      "n": 13,
+      "courses": 6,
+      "public_direct": 8,
+      "historical_base": 7.115384615384615,
+      "historical_aug": 3.6794871794871793,
+      "baseline": 5.371794871794871,
+      "augmented": 3.6794871794871793,
+      "reduction": 1.692307692307692,
+      "uniform_base": {
+        "mean": 6.3538461538461535,
+        "sd": 0.5635832108064953,
+        "q025": 5.256410256410256,
+        "q975": 7.461538461538462,
+        "z_descriptive": -1.7425133737499974,
+        "p_upper_mc": 0.9584083183363328
+      },
+      "course_matched_base": {
+        "mean": 5.94804358974359,
+        "sd": 0.4803301641657487,
+        "q025": 4.987179487179487,
+        "q975": 6.871794871794871,
+        "z_descriptive": -1.1996929631716222,
+        "p_upper_mc": 0.8860227954409118
+      },
+      "matched_holm_p": 1
+    },
+    {
+      "id": "C2",
+      "name": "网络流量工程与拥塞控制",
+      "needs": [
+        "GRP.1",
+        "GRP.2",
+        "GRP.3",
+        "GRP.5",
+        "OPT.5",
+        "OPT.7",
+        "PR.1.5"
+      ],
+      "n": 7,
+      "courses": 3,
+      "public_direct": 1,
+      "historical_base": 5.523809523809524,
+      "historical_aug": 3.6666666666666665,
+      "baseline": 4.476190476190476,
+      "augmented": 3.6666666666666665,
+      "reduction": 0.8095238095238098,
+      "uniform_base": {
+        "mean": 6.346704761904762,
+        "sd": 0.8317099171609383,
+        "q025": 4.761904761904762,
+        "q975": 7.9523809523809526,
+        "z_descriptive": -2.24899841533612,
+        "p_upper_mc": 0.9878024395120976
+      },
+      "course_matched_base": {
+        "mean": 4.459866666666667,
+        "sd": 0.4482045010251783,
+        "q025": 3.5238095238095237,
+        "q975": 5.238095238095238,
+        "z_descriptive": 0.03642044978680976,
+        "p_upper_mc": 0.5164967006598681
+      },
+      "matched_holm_p": 1
+    },
+    {
+      "id": "C3",
+      "name": "深度神经网络训练",
+      "needs": [
+        "LA.3.3",
+        "MA.9.3",
+        "MAT.6",
+        "OPT.1",
+        "OPT.10",
+        "OPT.2",
+        "OPT.6",
+        "PR.4.1",
+        "PR.4.2"
+      ],
+      "n": 9,
+      "courses": 5,
+      "public_direct": 4,
+      "historical_base": 6.333333333333333,
+      "historical_aug": 4,
+      "baseline": 4.527777777777778,
+      "augmented": 4,
+      "reduction": 0.5277777777777777,
+      "uniform_base": {
+        "mean": 6.349455555555555,
+        "sd": 0.6973020847576805,
+        "q025": 4.972222222222222,
+        "q975": 7.722222222222222,
+        "z_descriptive": -2.6124656982931995,
+        "p_upper_mc": 0.9946010797840432
+      },
+      "course_matched_base": {
+        "mean": 5.527927777777778,
+        "sd": 0.5864049887520854,
+        "q025": 4.361111111111111,
+        "q975": 6.666666666666667,
+        "z_descriptive": -1.7055618884286714,
+        "p_upper_mc": 0.9580083983203359
+      },
+      "matched_holm_p": 1
+    },
+    {
+      "id": "C4",
+      "name": "通信系统仿真与性能评估",
+      "needs": [
+        "MAT.6",
+        "NUM.7",
+        "PR.2.4",
+        "PR.5.2",
+        "PR.7.2",
+        "PR.7.3",
+        "PR.7.4",
+        "PR.8.2"
+      ],
+      "n": 8,
+      "courses": 3,
+      "public_direct": 6,
+      "historical_base": 5.821428571428571,
+      "historical_aug": 3.7142857142857144,
+      "baseline": 4.535714285714286,
+      "augmented": 3.7142857142857144,
+      "reduction": 0.8214285714285712,
+      "uniform_base": {
+        "mean": 6.3823,
+        "sd": 0.7662187009954156,
+        "q025": 4.892857142857143,
+        "q975": 7.928571428571429,
+        "z_descriptive": -2.4099982314276125,
+        "p_upper_mc": 0.993001399720056
+      },
+      "course_matched_base": {
+        "mean": 5.448671428571428,
+        "sd": 0.5003851273911782,
+        "q025": 4.464285714285714,
+        "q975": 6.428571428571429,
+        "z_descriptive": -1.8245089489708881,
+        "p_upper_mc": 0.967006598680264
+      },
+      "matched_holm_p": 1
+    },
+    {
+      "id": "C5",
+      "name": "状态估计与卡尔曼滤波",
+      "needs": [
+        "LA.3.3",
+        "MA.7.3",
+        "MAT.1",
+        "MAT.7",
+        "PR.7.2",
+        "STO.2",
+        "STO.5"
+      ],
+      "n": 7,
+      "courses": 5,
+      "public_direct": 3,
+      "historical_base": 8,
+      "historical_aug": 4.857142857142857,
+      "baseline": 6.285714285714286,
+      "augmented": 4.857142857142857,
+      "reduction": 1.4285714285714288,
+      "uniform_base": {
+        "mean": 6.374885714285714,
+        "sd": 0.8329282950902225,
+        "q025": 4.714285714285714,
+        "q975": 8,
+        "z_descriptive": -0.10705774926492255,
+        "p_upper_mc": 0.5600879824035193
+      },
+      "course_matched_base": {
+        "mean": 6.897133333333334,
+        "sd": 0.6027415370235527,
+        "q025": 5.714285714285714,
+        "q975": 8.047619047619047,
+        "z_descriptive": -1.0143967356859898,
+        "p_upper_mc": 0.8480303939212157
+      },
+      "matched_holm_p": 1
+    },
+    {
+      "id": "C6",
+      "name": "图像与语音压缩编码",
+      "needs": [
+        "FUN.2",
+        "INF.3",
+        "INF.4",
+        "LA.5.4",
+        "MA.12.2",
+        "MA.12.4",
+        "MAT.2",
+        "MAT.5",
+        "PR.4.1"
+      ],
+      "n": 9,
+      "courses": 6,
+      "public_direct": 4,
+      "historical_base": 8.972222222222221,
+      "historical_aug": 4.305555555555555,
+      "baseline": 6.5,
+      "augmented": 4.333333333333333,
+      "reduction": 2.166666666666667,
+      "uniform_base": {
+        "mean": 6.356177777777778,
+        "sd": 0.7012968906881656,
+        "q025": 4.972222222222222,
+        "q975": 7.694444444444445,
+        "z_descriptive": 0.20508036486671546,
+        "p_upper_mc": 0.42711457708458306
+      },
+      "course_matched_base": {
+        "mean": 7.277355555555555,
+        "sd": 0.5376880728672562,
+        "q025": 6.222222222222222,
+        "q975": 8.333333333333334,
+        "z_descriptive": -1.4457370263213334,
+        "p_upper_mc": 0.9290141971605679
+      },
+      "matched_holm_p": 1
+    },
+    {
+      "id": "C7",
+      "name": "无线定位与测距",
+      "needs": [
+        "LA.3.3",
+        "MAT.4",
+        "MAT.6",
+        "OPT.2",
+        "PR.7.2",
+        "PR.7.3"
+      ],
+      "n": 6,
+      "courses": 4,
+      "public_direct": 3,
+      "historical_base": 6.8,
+      "historical_aug": 4,
+      "baseline": 4.266666666666667,
+      "augmented": 4,
+      "reduction": 0.2666666666666666,
+      "uniform_base": {
+        "mean": 6.36356,
+        "sd": 0.9302392247636566,
+        "q025": 4.4,
+        "q975": 8.133333333333333,
+        "z_descriptive": -2.2541441787364804,
+        "p_upper_mc": 0.9848030393921215
+      },
+      "course_matched_base": {
+        "mean": 5.968133333333333,
+        "sd": 0.7193537717207639,
+        "q025": 4.533333333333333,
+        "q975": 7.333333333333333,
+        "z_descriptive": -2.3652710718352026,
+        "p_upper_mc": 0.991001799640072
+      },
+      "matched_holm_p": 1
+    },
+    {
+      "id": "C8",
+      "name": "推荐系统隐语义模型",
+      "needs": [
+        "LA.5.4",
+        "MAT.2",
+        "MAT.5",
+        "OPT.10",
+        "PR.4.4"
+      ],
+      "n": 5,
+      "courses": 4,
+      "public_direct": 2,
+      "historical_base": 7.5,
+      "historical_aug": 3.2,
+      "baseline": 6,
+      "augmented": 3.2,
+      "reduction": 2.8,
+      "uniform_base": {
+        "mean": 6.3489,
+        "sd": 1.0502736738583902,
+        "q025": 4.2,
+        "q975": 8.4,
+        "z_descriptive": -0.3321991293166919,
+        "p_upper_mc": 0.6554689062187562
+      },
+      "course_matched_base": {
+        "mean": 5.5215,
+        "sd": 0.786383971098089,
+        "q025": 3.9,
+        "q975": 7,
+        "z_descriptive": 0.6084813749850899,
+        "p_upper_mc": 0.30093981203759246
+      },
+      "matched_holm_p": 1
+    },
+    {
+      "id": "C9",
+      "name": "网络可靠性分析",
+      "needs": [
+        "GRP.5",
+        "PR.1.5"
+      ],
+      "n": 2,
+      "courses": 2,
+      "public_direct": 1,
+      "historical_base": 13,
+      "historical_aug": 7,
+      "baseline": 9,
+      "augmented": 7,
+      "reduction": 2,
+      "uniform_base": {
+        "mean": 6.3804,
+        "sd": 2.3484666997852024,
+        "q025": 2,
+        "q975": 11,
+        "z_descriptive": 1.1154512006662034,
+        "p_upper_mc": 0.19556088782243553
+      },
+      "course_matched_base": {
+        "mean": 6.5162,
+        "sd": 1.4706928843235763,
+        "q025": 3,
+        "q975": 9,
+        "z_descriptive": 1.6888638181875661,
+        "p_upper_mc": 0.07338532293541292
+      },
+      "matched_holm_p": 0.9540091981603679
+    },
+    {
+      "id": "C10",
+      "name": "排队系统与 SLA 性能评估",
+      "needs": [
+        "PR.2.4",
+        "STO.3",
+        "STO.4"
+      ],
+      "n": 3,
+      "courses": 2,
+      "public_direct": 1,
+      "historical_base": 2,
+      "historical_aug": 2,
+      "baseline": 2,
+      "augmented": 2,
+      "reduction": 0,
+      "uniform_base": {
+        "mean": 6.401866666666667,
+        "sd": 1.5554395105921384,
+        "q025": 3.3333333333333335,
+        "q975": 9.333333333333334,
+        "z_descriptive": -2.82998254621353,
+        "p_upper_mc": 0.9992001599680064
+      },
+      "course_matched_base": {
+        "mean": 3.678733333333333,
+        "sd": 0.9979584471420753,
+        "q025": 2,
+        "q975": 5.333333333333333,
+        "z_descriptive": -1.6821675673379402,
+        "p_upper_mc": 0.9866026794641072
+      },
+      "matched_holm_p": 1
+    },
+    {
+      "id": "C11",
+      "name": "大规模 MIMO 检测",
+      "needs": [
+        "LA.3.3",
+        "MAT.4",
+        "MAT.7",
+        "PR.4.4",
+        "PR.7.2",
+        "STO.5"
+      ],
+      "n": 6,
+      "courses": 4,
+      "public_direct": 3,
+      "historical_base": 8.333333333333334,
+      "historical_aug": 3.533333333333333,
+      "baseline": 5.6,
+      "augmented": 3.533333333333333,
+      "reduction": 2.0666666666666664,
+      "uniform_base": {
+        "mean": 6.379546666666666,
+        "sd": 0.9096887715892483,
+        "q025": 4.533333333333333,
+        "q975": 8.066666666666666,
+        "z_descriptive": -0.8569377692821026,
+        "p_upper_mc": 0.8140371925614877
+      },
+      "course_matched_base": {
+        "mean": 6.573666666666667,
+        "sd": 0.6696459263421728,
+        "q025": 5.266666666666667,
+        "q975": 7.866666666666666,
+        "z_descriptive": -1.454002224705758,
+        "p_upper_mc": 0.9344131173765247
+      },
+      "matched_holm_p": 1
+    },
+    {
+      "id": "C12",
+      "name": "强化学习策略优化",
+      "needs": [
+        "OPT.1",
+        "OPT.10",
+        "OPT.2",
+        "STO.2"
+      ],
+      "n": 4,
+      "courses": 2,
+      "public_direct": 0,
+      "historical_base": 6,
+      "historical_aug": 3.6666666666666665,
+      "baseline": 4.166666666666667,
+      "augmented": 3.6666666666666665,
+      "reduction": 0.5000000000000004,
+      "uniform_base": {
+        "mean": 6.3474,
+        "sd": 1.2064050895118108,
+        "q025": 4,
+        "q975": 8.666666666666666,
+        "z_descriptive": -1.8076294209068684,
+        "p_upper_mc": 0.9666066786642672
+      },
+      "course_matched_base": {
+        "mean": 5.087033333333333,
+        "sd": 0.6102801533357901,
+        "q025": 4,
+        "q975": 6.333333333333333,
+        "z_descriptive": -1.508105190109729,
+        "p_upper_mc": 0.948010397920416
+      },
+      "matched_holm_p": 1
+    },
+    {
+      "id": "C13",
+      "name": "A/B 测试与实验设计",
+      "needs": [
+        "PR.5.2",
+        "PR.6.3",
+        "PR.7.4",
+        "PR.8.2"
+      ],
+      "n": 4,
+      "courses": 1,
+      "public_direct": 4,
+      "historical_base": 3,
+      "historical_aug": 3,
+      "baseline": 3,
+      "augmented": 3,
+      "reduction": 0,
+      "uniform_base": {
+        "mean": 6.3815333333333335,
+        "sd": 1.2237915054815869,
+        "q025": 4,
+        "q975": 8.833333333333334,
+        "z_descriptive": -2.763161304999115,
+        "p_upper_mc": 0.9968006398720256
+      },
+      "course_matched_base": {
+        "mean": 4.031133333333333,
+        "sd": 0.9050277122828891,
+        "q025": 2.1666666666666665,
+        "q975": 5.833333333333333,
+        "z_descriptive": -1.1393389609389402,
+        "p_upper_mc": 0.8918216356728654
+      },
+      "matched_holm_p": 1
+    }
+  ],
+  "synthetic": {
+    "path": {
+      "n": 30,
+      "m": 29,
+      "components": 1,
+      "cycle_rank": 0,
+      "density": 0.06666666666666667,
+      "unreachable": 0,
+      "mean_reachable": 10.333333333333334,
+      "diameter_reachable": 29,
+      "global_efficiency": 0.20655083661519938
+    },
+    "star": {
+      "n": 30,
+      "m": 29,
+      "components": 1,
+      "cycle_rank": 0,
+      "density": 0.06666666666666667,
+      "unreachable": 0,
+      "mean_reachable": 1.9333333333333333,
+      "diameter_reachable": 2,
+      "global_efficiency": 0.5333333333333333
+    },
+    "path_plus_chord": {
+      "n": 30,
+      "m": 30,
+      "components": 1,
+      "cycle_rank": 1,
+      "density": 0.06896551724137931,
+      "unreachable": 0,
+      "mean_reachable": 7.758620689655173,
+      "diameter_reachable": 15,
+      "global_efficiency": 0.2265445282686662
+    }
+  },
+  "scope_deduplicated_cases": {
+    "baseline": {
+      "same": {
+        "n_pairs": 51,
+        "unreachable": 0,
+        "mean_reachable": 2.176470588235294
+      },
+      "cross": {
+        "n_pairs": 190,
+        "unreachable": 0,
+        "mean_reachable": 6.136842105263158
+      }
+    },
+    "augmented": {
+      "same": {
+        "n_pairs": 51,
+        "unreachable": 0,
+        "mean_reachable": 2.176470588235294
+      },
+      "cross": {
+        "n_pairs": 190,
+        "unreachable": 0,
+        "mean_reachable": 4.473684210526316
+      }
+    }
+  },
+  "nonpublic": {
+    "unique": 31,
+    "req_edge_count": 57,
+    "by_course": {
+      "FUN": 7,
+      "MAT": 15,
+      "INF": 4,
+      "NUM": 2,
+      "OPT": 15,
+      "STO": 7,
+      "MLM": 3,
+      "GRP": 4
+    },
+    "excluding_FUN_unique": 28,
+    "excluding_FUN_req_edges": 50
+  },
+  "greedy": [
+    {
+      "budget": 0,
+      "mean_case_distance": 5.05619423311731,
+      "edge": null
+    },
+    {
+      "budget": 1,
+      "mean_case_distance": 4.474523339907956,
+      "edge": [
+        "LA.5.4",
+        "PR.4.4"
+      ]
+    },
+    {
+      "budget": 2,
+      "mean_case_distance": 4.255682351836198,
+      "edge": [
+        "PR.1.4",
+        "PR.7.2"
+      ]
+    },
+    {
+      "budget": 3,
+      "mean_case_distance": 4.172466422466423,
+      "edge": [
+        "NUM.7",
+        "PR.5.2"
+      ]
+    },
+    {
+      "budget": 4,
+      "mean_case_distance": 4.093711843711843,
+      "edge": [
+        "LA.5.1",
+        "MA.12.4"
+      ]
+    },
+    {
+      "budget": 5,
+      "mean_case_distance": 4.025401521555367,
+      "edge": [
+        "LA.5.6",
+        "PR.4.4"
+      ]
+    },
+    {
+      "budget": 6,
+      "mean_case_distance": 3.9667371090448014,
+      "edge": [
+        "MA.9.5",
+        "OPT.7"
+      ]
+    },
+    {
+      "budget": 7,
+      "mean_case_distance": 3.929191321499014,
+      "edge": [
+        "MA.6.3",
+        "PR.4.1"
+      ]
+    },
+    {
+      "budget": 8,
+      "mean_case_distance": 3.903550295857988,
+      "edge": [
+        "MA.9.5",
+        "OPT.6"
+      ]
+    }
+  ],
+  "random_candidate_control": [
+    {
+      "budget": 1,
+      "mean": 4.913365384615385,
+      "q025": 4.474523339907956,
+      "q975": 5.05619423311731
+    },
+    {
+      "budget": 3,
+      "mean": 4.677369892927585,
+      "q025": 4.176927773081619,
+      "q975": 5.022071945148868
+    },
+    {
+      "budget": 5,
+      "mean": 4.4535598525406215,
+      "q025": 4.130332488024796,
+      "q975": 4.892265426880812
+    },
+    {
+      "budget": 8,
+      "mean": 4.220695078425847,
+      "q025": 3.9805297266835726,
+      "q975": 4.654381515919978
+    }
+  ]
+}

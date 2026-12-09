@@ -1,0 +1,7 @@
+# Keep the repository LF-only so the pipeline behaves the same on Windows,
+# macOS and Linux (line endings do not change any computation, but they do
+# change git diffs, and a CRLF shebang breaks shell wrappers).
+* text=auto eol=lf
+
+*.png binary
+*.pdf binary

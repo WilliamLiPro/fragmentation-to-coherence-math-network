@@ -1,0 +1,171 @@
+id,course,course_name,semester,name,kind
+FUN.1,FUN,Complex Analysis,3,复变函数,概念
+FUN.2,FUN,Complex Analysis,3,傅里叶变换,方法
+FUN.3,FUN,Complex Analysis,3,拉普拉斯变换,方法
+FUN.4,FUN,Complex Analysis,3,Z 变换,方法
+FUN.5,FUN,Complex Analysis,3,内积空间与正交展开,概念
+FUN.6,FUN,Complex Analysis,3,小波与多分辨率分析,方法
+FUN.7,FUN,Complex Analysis,3,变分法,方法
+GRP.1,GRP,Graph Theory and Network Optimization,"3, 5, 7",图的基本概念,概念
+GRP.2,GRP,Graph Theory and Network Optimization,"3, 5, 7",树与最短路,方法
+GRP.3,GRP,Graph Theory and Network Optimization,"3, 5, 7",网络流与最大流最小割,定理
+GRP.4,GRP,Graph Theory and Network Optimization,"3, 5, 7",匹配与覆盖,方法
+GRP.5,GRP,Graph Theory and Network Optimization,"3, 5, 7",谱图理论与复杂网络,概念
+INF.1,INF,Information Theory,6,熵与互信息,概念
+INF.2,INF,Information Theory,6,信道容量,定理
+INF.3,INF,Information Theory,6,率失真理论,定理
+INF.4,INF,Information Theory,6,信源编码,方法
+INF.5,INF,Information Theory,6,信道编码与有限域,方法
+LA.1.1,LA,Linear Algebra,1,行列式定义与性质,概念
+LA.1.2,LA,Linear Algebra,1,行列式计算,方法
+LA.1.3,LA,Linear Algebra,1,克拉默法则,定理
+LA.2.1,LA,Linear Algebra,1,矩阵运算,方法
+LA.2.2,LA,Linear Algebra,1,逆矩阵,概念
+LA.2.3,LA,Linear Algebra,1,分块矩阵,方法
+LA.3.1,LA,Linear Algebra,1,初等变换与初等矩阵,方法
+LA.3.2,LA,Linear Algebra,1,矩阵的秩,概念
+LA.3.3,LA,Linear Algebra,1,线性方程组解的判定,定理
+LA.4.1,LA,Linear Algebra,1,向量组线性相关性,概念
+LA.4.2,LA,Linear Algebra,1,极大无关组与向量组的秩,概念
+LA.4.3,LA,Linear Algebra,1,向量空间与基,概念
+LA.4.4,LA,Linear Algebra,1,线性方程组解的结构,定理
+LA.5.1,LA,Linear Algebra,1,内积与正交化,方法
+LA.5.2,LA,Linear Algebra,1,特征值与特征向量,概念
+LA.5.3,LA,Linear Algebra,1,相似矩阵与对角化,定理
+LA.5.4,LA,Linear Algebra,1,实对称矩阵对角化,定理
+LA.5.5,LA,Linear Algebra,1,二次型与标准形,方法
+LA.5.6,LA,Linear Algebra,1,正定性,概念
+LA.6.1,LA,Linear Algebra,1,线性空间,概念
+LA.6.2,LA,Linear Algebra,1,基变换与坐标变换,方法
+LA.6.3,LA,Linear Algebra,1,线性变换及其矩阵表示,定理
+MA.1.1,MA,Advanced Mathematics,1-2,函数与初等函数,概念
+MA.1.2,MA,Advanced Mathematics,1-2,数列极限,概念
+MA.1.3,MA,Advanced Mathematics,1-2,函数极限,概念
+MA.1.4,MA,Advanced Mathematics,1-2,无穷小与无穷小比较,概念
+MA.1.5,MA,Advanced Mathematics,1-2,极限运算法则,方法
+MA.1.6,MA,Advanced Mathematics,1-2,两个重要极限,定理
+MA.1.7,MA,Advanced Mathematics,1-2,连续性与间断点,概念
+MA.1.8,MA,Advanced Mathematics,1-2,闭区间连续函数性质,定理
+MA.10.1,MA,Advanced Mathematics,1-2,二重积分,概念
+MA.10.2,MA,Advanced Mathematics,1-2,三重积分,概念
+MA.10.3,MA,Advanced Mathematics,1-2,坐标变换与雅可比,方法
+MA.10.4,MA,Advanced Mathematics,1-2,重积分应用,应用
+MA.11.1,MA,Advanced Mathematics,1-2,第一类曲线曲面积分,概念
+MA.11.2,MA,Advanced Mathematics,1-2,第二类曲线曲面积分,概念
+MA.11.3,MA,Advanced Mathematics,1-2,格林公式,定理
+MA.11.4,MA,Advanced Mathematics,1-2,高斯公式与斯托克斯公式,定理
+MA.12.1,MA,Advanced Mathematics,1-2,数项级数,概念
+MA.12.2,MA,Advanced Mathematics,1-2,幂级数,概念
+MA.12.3,MA,Advanced Mathematics,1-2,函数展开成幂级数,方法
+MA.12.4,MA,Advanced Mathematics,1-2,傅里叶级数,方法
+MA.2.1,MA,Advanced Mathematics,1-2,导数定义,概念
+MA.2.2,MA,Advanced Mathematics,1-2,求导法则,方法
+MA.2.3,MA,Advanced Mathematics,1-2,高阶导数,方法
+MA.2.4,MA,Advanced Mathematics,1-2,隐函数与参数方程求导,方法
+MA.2.5,MA,Advanced Mathematics,1-2,微分与线性近似,概念
+MA.3.1,MA,Advanced Mathematics,1-2,微分中值定理,定理
+MA.3.2,MA,Advanced Mathematics,1-2,洛必达法则,方法
+MA.3.3,MA,Advanced Mathematics,1-2,泰勒公式,定理
+MA.3.4,MA,Advanced Mathematics,1-2,单调性与极值,方法
+MA.3.5,MA,Advanced Mathematics,1-2,凹凸性与拐点,方法
+MA.3.6,MA,Advanced Mathematics,1-2,曲率,应用
+MA.3.7,MA,Advanced Mathematics,1-2,方程近似解（牛顿法）,方法
+MA.4.1,MA,Advanced Mathematics,1-2,原函数与不定积分,概念
+MA.4.2,MA,Advanced Mathematics,1-2,换元积分法,方法
+MA.4.3,MA,Advanced Mathematics,1-2,分部积分法,方法
+MA.4.4,MA,Advanced Mathematics,1-2,有理函数积分,方法
+MA.5.1,MA,Advanced Mathematics,1-2,定积分概念与性质,概念
+MA.5.2,MA,Advanced Mathematics,1-2,微积分基本定理,定理
+MA.5.3,MA,Advanced Mathematics,1-2,定积分换元与分部,方法
+MA.5.4,MA,Advanced Mathematics,1-2,反常积分,概念
+MA.5.5,MA,Advanced Mathematics,1-2,积分中值定理,定理
+MA.6.1,MA,Advanced Mathematics,1-2,定积分几何应用,应用
+MA.6.2,MA,Advanced Mathematics,1-2,定积分物理应用,应用
+MA.6.3,MA,Advanced Mathematics,1-2,微元法,方法
+MA.7.1,MA,Advanced Mathematics,1-2,一阶微分方程,方法
+MA.7.2,MA,Advanced Mathematics,1-2,可降阶高阶方程,方法
+MA.7.3,MA,Advanced Mathematics,1-2,二阶常系数线性方程,方法
+MA.7.4,MA,Advanced Mathematics,1-2,微分方程建模,应用
+MA.8.1,MA,Advanced Mathematics,1-2,向量代数,概念
+MA.8.2,MA,Advanced Mathematics,1-2,平面与直线,方法
+MA.8.3,MA,Advanced Mathematics,1-2,空间曲面与曲线,概念
+MA.8.4,MA,Advanced Mathematics,1-2,二次曲面,概念
+MA.9.1,MA,Advanced Mathematics,1-2,偏导数,概念
+MA.9.2,MA,Advanced Mathematics,1-2,全微分,概念
+MA.9.3,MA,Advanced Mathematics,1-2,多元复合与隐函数求导,方法
+MA.9.4,MA,Advanced Mathematics,1-2,方向导数与梯度,概念
+MA.9.5,MA,Advanced Mathematics,1-2,多元极值与条件极值,方法
+MA.9.6,MA,Advanced Mathematics,1-2,多元微分几何应用,应用
+MAT.1,MAT,Matrix Analysis and Applications,3,矩阵分解（LU/QR）,方法
+MAT.2,MAT,Matrix Analysis and Applications,3,奇异值分解,定理
+MAT.3,MAT,Matrix Analysis and Applications,3,Cholesky 分解,方法
+MAT.4,MAT,Matrix Analysis and Applications,3,广义逆与最小二乘解,方法
+MAT.5,MAT,Matrix Analysis and Applications,3,矩阵范数与条件数,概念
+MAT.6,MAT,Matrix Analysis and Applications,3,矩阵微分与 Kronecker 积,方法
+MAT.7,MAT,Matrix Analysis and Applications,3,特征值扰动与秩揭示,定理
+MLM.1,MLM,Mathematical Foundations of Artificial Intelligence,"5, 7",概率图模型,概念
+MLM.2,MLM,Mathematical Foundations of Artificial Intelligence,"5, 7",EM 算法,方法
+MLM.3,MLM,Mathematical Foundations of Artificial Intelligence,"5, 7",变分推断,方法
+MLM.4,MLM,Mathematical Foundations of Artificial Intelligence,"5, 7",MCMC 采样,方法
+MLM.5,MLM,Mathematical Foundations of Artificial Intelligence,"5, 7",核方法与再生核希尔伯特空间,概念
+MLM.6,MLM,Mathematical Foundations of Artificial Intelligence,"5, 7",矩阵微积分,方法
+NUM.1,NUM,Numerical Methods,"4, 6",误差与数值稳定性,概念
+NUM.2,NUM,Numerical Methods,"4, 6",插值与函数逼近,方法
+NUM.3,NUM,Numerical Methods,"4, 6",数值积分,方法
+NUM.4,NUM,Numerical Methods,"4, 6",线性方程组迭代法,方法
+NUM.5,NUM,Numerical Methods,"4, 6",特征值数值算法,方法
+NUM.6,NUM,Numerical Methods,"4, 6",常微分方程数值解,方法
+NUM.7,NUM,Numerical Methods,"4, 6",蒙特卡洛方法,方法
+OPT.1,OPT,Optimization Methods,"3, 5, 7",凸集与凸函数,概念
+OPT.10,OPT,Optimization Methods,"3, 5, 7",随机梯度与 ADMM,方法
+OPT.2,OPT,Optimization Methods,"3, 5, 7",无约束优化与梯度法,方法
+OPT.3,OPT,Optimization Methods,"3, 5, 7",牛顿法与拟牛顿法,方法
+OPT.4,OPT,Optimization Methods,"3, 5, 7",共轭梯度与信赖域,方法
+OPT.5,OPT,Optimization Methods,"3, 5, 7",拉格朗日对偶,定理
+OPT.6,OPT,Optimization Methods,"3, 5, 7",KKT 条件,定理
+OPT.7,OPT,Optimization Methods,"3, 5, 7",线性规划与单纯形法,方法
+OPT.8,OPT,Optimization Methods,"3, 5, 7",内点法,方法
+OPT.9,OPT,Optimization Methods,"3, 5, 7",整数规划与组合优化,方法
+PR.1.1,PR,Probability and Statistics,4,样本空间与随机事件,概念
+PR.1.2,PR,Probability and Statistics,4,古典概型与几何概型,方法
+PR.1.3,PR,Probability and Statistics,4,条件概率,概念
+PR.1.4,PR,Probability and Statistics,4,全概率公式与贝叶斯公式,定理
+PR.1.5,PR,Probability and Statistics,4,事件的独立性,概念
+PR.2.1,PR,Probability and Statistics,4,随机变量与分布函数,概念
+PR.2.2,PR,Probability and Statistics,4,离散型随机变量,概念
+PR.2.3,PR,Probability and Statistics,4,连续型随机变量与密度,概念
+PR.2.4,PR,Probability and Statistics,4,常见分布,概念
+PR.2.5,PR,Probability and Statistics,4,随机变量函数的分布,方法
+PR.3.1,PR,Probability and Statistics,4,二维随机变量联合分布,概念
+PR.3.2,PR,Probability and Statistics,4,边缘分布,方法
+PR.3.3,PR,Probability and Statistics,4,条件分布,概念
+PR.3.4,PR,Probability and Statistics,4,随机变量的独立性,概念
+PR.3.5,PR,Probability and Statistics,4,二维随机变量函数的分布,方法
+PR.4.1,PR,Probability and Statistics,4,数学期望,概念
+PR.4.2,PR,Probability and Statistics,4,方差,概念
+PR.4.3,PR,Probability and Statistics,4,协方差与相关系数,概念
+PR.4.4,PR,Probability and Statistics,4,矩与协方差矩阵,概念
+PR.4.5,PR,Probability and Statistics,4,切比雪夫不等式,定理
+PR.5.1,PR,Probability and Statistics,4,大数定律,定理
+PR.5.2,PR,Probability and Statistics,4,中心极限定理,定理
+PR.6.1,PR,Probability and Statistics,4,总体与样本,概念
+PR.6.2,PR,Probability and Statistics,4,统计量与经验分布,概念
+PR.6.3,PR,Probability and Statistics,4,三大抽样分布,概念
+PR.6.4,PR,Probability and Statistics,4,正态总体统计量的分布,定理
+PR.7.1,PR,Probability and Statistics,4,矩估计,方法
+PR.7.2,PR,Probability and Statistics,4,极大似然估计,方法
+PR.7.3,PR,Probability and Statistics,4,估计量的评价标准,概念
+PR.7.4,PR,Probability and Statistics,4,区间估计,方法
+PR.8.1,PR,Probability and Statistics,4,假设检验的基本原理,概念
+PR.8.2,PR,Probability and Statistics,4,正态总体的假设检验,方法
+PR.8.3,PR,Probability and Statistics,4,两类错误与功效,概念
+PR.8.4,PR,Probability and Statistics,4,拟合优度检验,方法
+PR.9.1,PR,Probability and Statistics,4,单因素方差分析,方法
+PR.9.2,PR,Probability and Statistics,4,一元线性回归,方法
+PR.9.3,PR,Probability and Statistics,4,最小二乘估计,方法
+STO.1,STO,Stochastic Processes,1-8,随机过程基本概念,概念
+STO.2,STO,Stochastic Processes,1-8,马尔可夫链,概念
+STO.3,STO,Stochastic Processes,1-8,泊松过程,概念
+STO.4,STO,Stochastic Processes,1-8,排队论,方法
+STO.5,STO,Stochastic Processes,1-8,平稳过程与功率谱,概念
+STO.6,STO,Stochastic Processes,1-8,鞅与停时,概念

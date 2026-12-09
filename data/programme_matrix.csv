@@ -1,0 +1,12 @@
+course,course_name,semester,Communication Engineering,Network Engineering,Artificial Intelligence,Data Science
+MA,Advanced Mathematics,1-2,yes,yes,yes,yes
+LA,Linear Algebra,1,yes,yes,yes,yes
+PR,Probability and Statistics,4,yes,yes,yes,yes
+FUN,Complex Analysis,3,yes,yes,,
+OPT,Optimization Methods,"3, 5, 7",yes,yes,yes,yes
+MAT,Matrix Analysis and Applications,3,yes,,yes,yes
+STO,Stochastic Processes,1-8,yes,yes,yes,yes
+NUM,Numerical Methods,"4, 6",,yes,,yes
+GRP,Graph Theory and Network Optimization,"3, 5, 7",,yes,,
+INF,Information Theory,6,yes,,,
+MLM,Mathematical Foundations of Artificial Intelligence,"5, 7",,,yes,

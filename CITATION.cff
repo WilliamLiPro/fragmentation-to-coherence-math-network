@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this code or the coded knowledge graph, please cite the paper and this deposit."
+title: "From Fragmentation to Coherence: A Network-Topology Framework for Cross-Course Knowledge Links in Undergraduate Mathematics for Network and Information Engineering Programmes"
+abstract: >-
+  Analysis code and expert-coded data for a knowledge-point-level network of the
+  mathematics provision of a four-programme engineering cluster: 170 knowledge
+  points, 235 dependency links, twelve engineering problems used as demand
+  sub-graphs, fourteen candidate cross-course links, and an inter-coder
+  reliability study.
+type: software
+license: MIT
+repository-code: "https://github.com/USERNAME/fragmentation-to-coherence-math-network"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.XXXXXXX
+    description: Archived snapshot (to be minted on deposit)
+keywords:
+  - curriculum analytics
+  - knowledge graph
+  - mathematics education
+  - engineering education
+  - network topology
+  - inter-coder reliability
+authors:
+  - family-names: FAMILYNAME
+    given-names: GIVENNAME
+    affiliation: "School of Mathematics and Physics, NAME OF UNIVERSITY"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+version: "1.0.0"
+date-released: "2026-12-09"

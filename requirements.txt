@@ -1,0 +1,3 @@
+# Everything except the standard library is needed only for the two figures.
+matplotlib>=3.5
+numpy>=1.20

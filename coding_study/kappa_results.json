@@ -1,0 +1,97 @@
+{
+  "n_pairs": 60,
+  "dropped": [],
+  "kappa_four_label": 0.7065483198985599,
+  "ci95_four_label": [
+    0.5876477595528268,
+    0.8099990403991939
+  ],
+  "kappa_binary": 0.7201808931599774,
+  "ci95_binary": [
+    0.5721289555786659,
+    0.85
+  ],
+  "kappa_kind": 0.7601111454152517,
+  "ci95_kind": [
+    0.5873605947955388,
+    0.8997893469756245
+  ],
+  "n_related_unanimous": 37,
+  "p_bar": 0.8,
+  "p_e": 0.3184567901234568,
+  "pabak": 0.6000000000000001,
+  "unanimous": 42,
+  "band": "substantial",
+  "label_distribution": {
+    "prerequisite": 0.3611111111111111,
+    "same-structure": 0.027777777777777776,
+    "tool-application": 0.28888888888888886,
+    "no-relation": 0.32222222222222224
+  },
+  "frames": [
+    {
+      "frame": "candidate_link",
+      "n": 8,
+      "unanimous": 4,
+      "majority": "rel",
+      "expected": "rel",
+      "matches": "yes",
+      "label_mix": {
+        "tool-application": 9,
+        "prerequisite": 8,
+        "no-relation": 7
+      }
+    },
+    {
+      "frame": "existing_cross",
+      "n": 16,
+      "unanimous": 10,
+      "majority": "rel",
+      "expected": "rel",
+      "matches": "yes",
+      "label_mix": {
+        "tool-application": 21,
+        "prerequisite": 21,
+        "no-relation": 6
+      }
+    },
+    {
+      "frame": "random_non_edge",
+      "n": 8,
+      "unanimous": 8,
+      "majority": "none",
+      "expected": "none",
+      "matches": "yes",
+      "label_mix": {
+        "no-relation": 24
+      }
+    },
+    {
+      "frame": "existing_internal",
+      "n": 14,
+      "unanimous": 12,
+      "majority": "rel",
+      "expected": "rel",
+      "matches": "yes",
+      "label_mix": {
+        "prerequisite": 25,
+        "tool-application": 10,
+        "same-structure": 5,
+        "no-relation": 2
+      }
+    },
+    {
+      "frame": "near_miss",
+      "n": 14,
+      "unanimous": 8,
+      "majority": "rel",
+      "expected": "none",
+      "matches": "no",
+      "label_mix": {
+        "no-relation": 19,
+        "tool-application": 12,
+        "prerequisite": 11
+      }
+    }
+  ]
+}

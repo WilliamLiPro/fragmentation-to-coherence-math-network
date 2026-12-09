@@ -1,0 +1,6 @@
+programme,nodes,edges,cross_course_edges,cross_course_share_pct,mean_distance,diameter
+Communication Engineering,152,208,21,10.1,6.866,15
+Network Engineering,152,209,22,10.5,6.336,14
+Artificial Intelligence,146,201,20,10.0,6.750,15
+Data Science,147,207,24,11.6,6.259,14
+All four (aggregate),170,235,34,14.5,6.368,14

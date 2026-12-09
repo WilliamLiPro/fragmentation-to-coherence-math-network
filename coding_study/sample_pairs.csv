@@ -1,0 +1,61 @@
+pair_id,node_a,node_b,course_a,course_b,coder_1,coder_2,coder_3
+1,FUN.3,MA.12.2,Complex Analysis,Advanced Mathematics,no-relation,tool-application,no-relation
+2,FUN.3,MA.7.3,Complex Analysis,Advanced Mathematics,tool-application,tool-application,tool-application
+3,FUN.4,LA.6.1,Complex Analysis,Linear Algebra,no-relation,no-relation,no-relation
+4,GRP.1,GRP.5,Graph Theory and Network Optimization,Graph Theory and Network Optimization,prerequisite,prerequisite,prerequisite
+5,GRP.1,LA.2.1,Graph Theory and Network Optimization,Linear Algebra,tool-application,tool-application,tool-application
+6,GRP.1,LA.2.3,Graph Theory and Network Optimization,Linear Algebra,no-relation,tool-application,no-relation
+7,GRP.1,MAT.7,Graph Theory and Network Optimization,Matrix Analysis and Applications,no-relation,tool-application,no-relation
+8,GRP.3,LA.2.1,Graph Theory and Network Optimization,Linear Algebra,no-relation,tool-application,no-relation
+9,GRP.3,MA.9.5,Graph Theory and Network Optimization,Advanced Mathematics,no-relation,tool-application,no-relation
+10,GRP.5,MAT.7,Graph Theory and Network Optimization,Matrix Analysis and Applications,tool-application,tool-application,tool-application
+11,INF.1,PR.1.4,Information Theory,Probability and Statistics,tool-application,prerequisite,tool-application
+12,LA.1.1,LA.2.1,Linear Algebra,Linear Algebra,prerequisite,prerequisite,prerequisite
+13,LA.2.2,MAT.5,Linear Algebra,Matrix Analysis and Applications,prerequisite,prerequisite,prerequisite
+14,LA.2.2,NUM.4,Linear Algebra,Numerical Methods,no-relation,tool-application,no-relation
+15,LA.3.1,LA.4.1,Linear Algebra,Linear Algebra,tool-application,tool-application,tool-application
+16,LA.3.2,NUM.4,Linear Algebra,Numerical Methods,no-relation,no-relation,no-relation
+17,LA.3.3,NUM.4,Linear Algebra,Numerical Methods,no-relation,prerequisite,no-relation
+18,LA.5.1,MAT.2,Linear Algebra,Matrix Analysis and Applications,prerequisite,prerequisite,tool-application
+19,LA.5.1,PR.2.2,Linear Algebra,Probability and Statistics,no-relation,no-relation,no-relation
+20,LA.5.1,PR.9.3,Linear Algebra,Probability and Statistics,tool-application,prerequisite,tool-application
+21,LA.5.2,PR.1.1,Linear Algebra,Probability and Statistics,no-relation,no-relation,no-relation
+22,LA.5.3,LA.6.3,Linear Algebra,Linear Algebra,same-structure,same-structure,same-structure
+23,LA.5.4,MAT.2,Linear Algebra,Matrix Analysis and Applications,prerequisite,prerequisite,prerequisite
+24,LA.5.4,MAT.4,Linear Algebra,Matrix Analysis and Applications,prerequisite,prerequisite,prerequisite
+25,LA.5.5,LA.5.6,Linear Algebra,Linear Algebra,prerequisite,prerequisite,prerequisite
+26,LA.5.6,MA.4.4,Linear Algebra,Advanced Mathematics,no-relation,no-relation,no-relation
+27,LA.5.6,MAT.3,Linear Algebra,Matrix Analysis and Applications,prerequisite,prerequisite,tool-application
+28,LA.5.6,OPT.1,Linear Algebra,Optimization Methods,prerequisite,prerequisite,prerequisite
+29,LA.5.6,PR.4.4,Linear Algebra,Probability and Statistics,no-relation,tool-application,no-relation
+30,MA.1.1,PR.8.1,Advanced Mathematics,Probability and Statistics,no-relation,no-relation,no-relation
+31,MA.10.1,PR.3.5,Advanced Mathematics,Probability and Statistics,tool-application,tool-application,tool-application
+32,MA.10.3,PR.2.5,Advanced Mathematics,Probability and Statistics,tool-application,prerequisite,tool-application
+33,MA.11.2,MA.11.4,Advanced Mathematics,Advanced Mathematics,prerequisite,prerequisite,prerequisite
+34,MA.2.1,MA.2.5,Advanced Mathematics,Advanced Mathematics,same-structure,same-structure,prerequisite
+35,MA.3.3,MA.3.7,Advanced Mathematics,Advanced Mathematics,tool-application,tool-application,tool-application
+36,MA.3.3,NUM.1,Advanced Mathematics,Numerical Methods,tool-application,tool-application,tool-application
+37,MA.3.4,OPT.1,Advanced Mathematics,Optimization Methods,tool-application,prerequisite,tool-application
+38,MA.3.5,MAT.3,Advanced Mathematics,Matrix Analysis and Applications,no-relation,no-relation,no-relation
+39,MA.5.1,MAT.6,Advanced Mathematics,Matrix Analysis and Applications,no-relation,no-relation,no-relation
+40,MA.5.1,PR.3.5,Advanced Mathematics,Probability and Statistics,tool-application,tool-application,tool-application
+41,MA.5.2,MA.7.1,Advanced Mathematics,Advanced Mathematics,tool-application,tool-application,tool-application
+42,MA.5.3,NUM.3,Advanced Mathematics,Numerical Methods,no-relation,tool-application,no-relation
+43,MA.5.3,PR.2.1,Advanced Mathematics,Probability and Statistics,no-relation,no-relation,no-relation
+44,MA.6.1,MA.6.3,Advanced Mathematics,Advanced Mathematics,tool-application,tool-application,tool-application
+45,MA.7.1,MA.7.3,Advanced Mathematics,Advanced Mathematics,prerequisite,prerequisite,prerequisite
+46,MA.8.3,STO.1,Advanced Mathematics,Stochastic Processes,no-relation,no-relation,no-relation
+47,MA.9.4,OPT.2,Advanced Mathematics,Optimization Methods,prerequisite,prerequisite,prerequisite
+48,MA.9.4,OPT.3,Advanced Mathematics,Optimization Methods,prerequisite,prerequisite,prerequisite
+49,MA.9.5,OPT.6,Advanced Mathematics,Optimization Methods,prerequisite,prerequisite,prerequisite
+50,MA.9.5,PR.2.3,Advanced Mathematics,Probability and Statistics,no-relation,no-relation,no-relation
+51,MA.9.5,PR.7.2,Advanced Mathematics,Probability and Statistics,tool-application,tool-application,tool-application
+52,MAT.1,NUM.1,Matrix Analysis and Applications,Numerical Methods,prerequisite,prerequisite,prerequisite
+53,MLM.1,PR.3.4,Mathematical Foundations of Artificial Intelligence,Probability and Statistics,prerequisite,prerequisite,prerequisite
+54,OPT.1,OPT.2,Optimization Methods,Optimization Methods,prerequisite,prerequisite,prerequisite
+55,PR.1.4,PR.7.2,Probability and Statistics,Probability and Statistics,no-relation,no-relation,no-relation
+56,PR.2.4,STO.1,Probability and Statistics,Stochastic Processes,prerequisite,prerequisite,prerequisite
+57,PR.2.4,STO.5,Probability and Statistics,Stochastic Processes,no-relation,prerequisite,no-relation
+58,PR.4.2,PR.5.1,Probability and Statistics,Probability and Statistics,prerequisite,prerequisite,prerequisite
+59,PR.8.2,PR.8.4,Probability and Statistics,Probability and Statistics,no-relation,tool-application,no-relation
+60,STO.2,STO.4,Stochastic Processes,Stochastic Processes,prerequisite,prerequisite,prerequisite

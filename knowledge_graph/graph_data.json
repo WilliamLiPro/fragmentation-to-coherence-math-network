@@ -1,0 +1,3698 @@
+{
+ "nodes": [
+  {
+   "id": "MA.1.1",
+   "name": "函数与初等函数",
+   "kind": "概念",
+   "note": "分段函数、复合与反函数为建模的基本语言",
+   "course": "MA"
+  },
+  {
+   "id": "MA.1.2",
+   "name": "数列极限",
+   "kind": "概念",
+   "note": "ε-N 语言",
+   "course": "MA"
+  },
+  {
+   "id": "MA.1.3",
+   "name": "函数极限",
+   "kind": "概念",
+   "note": "ε-δ 语言，单侧极限",
+   "course": "MA"
+  },
+  {
+   "id": "MA.1.4",
+   "name": "无穷小与无穷小比较",
+   "kind": "概念",
+   "note": "等价无穷小替换是工程近似的基础",
+   "course": "MA"
+  },
+  {
+   "id": "MA.1.5",
+   "name": "极限运算法则",
+   "kind": "方法",
+   "note": "",
+   "course": "MA"
+  },
+  {
+   "id": "MA.1.6",
+   "name": "两个重要极限",
+   "kind": "定理",
+   "note": "自然常数 e 与 sinc 形式的来源",
+   "course": "MA"
+  },
+  {
+   "id": "MA.1.7",
+   "name": "连续性与间断点",
+   "kind": "概念",
+   "note": "",
+   "course": "MA"
+  },
+  {
+   "id": "MA.1.8",
+   "name": "闭区间连续函数性质",
+   "kind": "定理",
+   "note": "有界性、最值性、介值性",
+   "course": "MA"
+  },
+  {
+   "id": "MA.2.1",
+   "name": "导数定义",
+   "kind": "概念",
+   "note": "变化率、瞬时速度",
+   "course": "MA"
+  },
+  {
+   "id": "MA.2.2",
+   "name": "求导法则",
+   "kind": "方法",
+   "note": "四则、复合、反函数求导",
+   "course": "MA"
+  },
+  {
+   "id": "MA.2.3",
+   "name": "高阶导数",
+   "kind": "方法",
+   "note": "",
+   "course": "MA"
+  },
+  {
+   "id": "MA.2.4",
+   "name": "隐函数与参数方程求导",
+   "kind": "方法",
+   "note": "",
+   "course": "MA"
+  },
+  {
+   "id": "MA.2.5",
+   "name": "微分与线性近似",
+   "kind": "概念",
+   "note": "以线性映射近似非线性映射的原型",
+   "course": "MA"
+  },
+  {
+   "id": "MA.3.1",
+   "name": "微分中值定理",
+   "kind": "定理",
+   "note": "罗尔、拉格朗日、柯西",
+   "course": "MA"
+  },
+  {
+   "id": "MA.3.2",
+   "name": "洛必达法则",
+   "kind": "方法",
+   "note": "",
+   "course": "MA"
+  },
+  {
+   "id": "MA.3.3",
+   "name": "泰勒公式",
+   "kind": "定理",
+   "note": "多项式局部逼近，误差项",
+   "course": "MA"
+  },
+  {
+   "id": "MA.3.4",
+   "name": "单调性与极值",
+   "kind": "方法",
+   "note": "",
+   "course": "MA"
+  },
+  {
+   "id": "MA.3.5",
+   "name": "凹凸性与拐点",
+   "kind": "方法",
+   "note": "凸性判据的一元特例",
+   "course": "MA"
+  },
+  {
+   "id": "MA.3.6",
+   "name": "曲率",
+   "kind": "应用",
+   "note": "",
+   "course": "MA"
+  },
+  {
+   "id": "MA.3.7",
+   "name": "方程近似解（牛顿法）",
+   "kind": "方法",
+   "note": "迭代格式 x_{k+1}=x_k-f/f'",
+   "course": "MA"
+  },
+  {
+   "id": "MA.4.1",
+   "name": "原函数与不定积分",
+   "kind": "概念",
+   "note": "",
+   "course": "MA"
+  },
+  {
+   "id": "MA.4.2",
+   "name": "换元积分法",
+   "kind": "方法",
+   "note": "",
+   "course": "MA"
+  },
+  {
+   "id": "MA.4.3",
+   "name": "分部积分法",
+   "kind": "方法",
+   "note": "",
+   "course": "MA"
+  },
+  {
+   "id": "MA.4.4",
+   "name": "有理函数积分",
+   "kind": "方法",
+   "note": "",
+   "course": "MA"
+  },
+  {
+   "id": "MA.5.1",
+   "name": "定积分概念与性质",
+   "kind": "概念",
+   "note": "黎曼和的极限",
+   "course": "MA"
+  },
+  {
+   "id": "MA.5.2",
+   "name": "微积分基本定理",
+   "kind": "定理",
+   "note": "微分与积分的互逆",
+   "course": "MA"
+  },
+  {
+   "id": "MA.5.3",
+   "name": "定积分换元与分部",
+   "kind": "方法",
+   "note": "",
+   "course": "MA"
+  },
+  {
+   "id": "MA.5.4",
+   "name": "反常积分",
+   "kind": "概念",
+   "note": "",
+   "course": "MA"
+  },
+  {
+   "id": "MA.5.5",
+   "name": "积分中值定理",
+   "kind": "定理",
+   "note": "",
+   "course": "MA"
+  },
+  {
+   "id": "MA.6.1",
+   "name": "定积分几何应用",
+   "kind": "应用",
+   "note": "面积、体积、弧长",
+   "course": "MA"
+  },
+  {
+   "id": "MA.6.2",
+   "name": "定积分物理应用",
+   "kind": "应用",
+   "note": "功、压力、质心、转动惯量",
+   "course": "MA"
+  },
+  {
+   "id": "MA.6.3",
+   "name": "微元法",
+   "kind": "方法",
+   "note": "以微分元累加求总量的建模范式",
+   "course": "MA"
+  },
+  {
+   "id": "MA.7.1",
+   "name": "一阶微分方程",
+   "kind": "方法",
+   "note": "可分离、齐次、一阶线性",
+   "course": "MA"
+  },
+  {
+   "id": "MA.7.2",
+   "name": "可降阶高阶方程",
+   "kind": "方法",
+   "note": "",
+   "course": "MA"
+  },
+  {
+   "id": "MA.7.3",
+   "name": "二阶常系数线性方程",
+   "kind": "方法",
+   "note": "特征方程法，振荡与衰减解",
+   "course": "MA"
+  },
+  {
+   "id": "MA.7.4",
+   "name": "微分方程建模",
+   "kind": "应用",
+   "note": "增长、衰减、振动、电路",
+   "course": "MA"
+  },
+  {
+   "id": "MA.8.1",
+   "name": "向量代数",
+   "kind": "概念",
+   "note": "数量积、向量积",
+   "course": "MA"
+  },
+  {
+   "id": "MA.8.2",
+   "name": "平面与直线",
+   "kind": "方法",
+   "note": "",
+   "course": "MA"
+  },
+  {
+   "id": "MA.8.3",
+   "name": "空间曲面与曲线",
+   "kind": "概念",
+   "note": "",
+   "course": "MA"
+  },
+  {
+   "id": "MA.8.4",
+   "name": "二次曲面",
+   "kind": "概念",
+   "note": "与二次型分类同源",
+   "course": "MA"
+  },
+  {
+   "id": "MA.9.1",
+   "name": "偏导数",
+   "kind": "概念",
+   "note": "",
+   "course": "MA"
+  },
+  {
+   "id": "MA.9.2",
+   "name": "全微分",
+   "kind": "概念",
+   "note": "可微的线性主部",
+   "course": "MA"
+  },
+  {
+   "id": "MA.9.3",
+   "name": "多元复合与隐函数求导",
+   "kind": "方法",
+   "note": "链式法则的多元形式",
+   "course": "MA"
+  },
+  {
+   "id": "MA.9.4",
+   "name": "方向导数与梯度",
+   "kind": "概念",
+   "note": "方向导数最大值方向；梯度为微分算子的向量表示",
+   "course": "MA"
+  },
+  {
+   "id": "MA.9.5",
+   "name": "多元极值与条件极值",
+   "kind": "方法",
+   "note": "拉格朗日乘数法",
+   "course": "MA"
+  },
+  {
+   "id": "MA.9.6",
+   "name": "多元微分几何应用",
+   "kind": "应用",
+   "note": "切平面、法线",
+   "course": "MA"
+  },
+  {
+   "id": "MA.10.1",
+   "name": "二重积分",
+   "kind": "概念",
+   "note": "",
+   "course": "MA"
+  },
+  {
+   "id": "MA.10.2",
+   "name": "三重积分",
+   "kind": "概念",
+   "note": "",
+   "course": "MA"
+  },
+  {
+   "id": "MA.10.3",
+   "name": "坐标变换与雅可比",
+   "kind": "方法",
+   "note": "体积元伸缩率=雅可比行列式",
+   "course": "MA"
+  },
+  {
+   "id": "MA.10.4",
+   "name": "重积分应用",
+   "kind": "应用",
+   "note": "质量、质心、转动惯量",
+   "course": "MA"
+  },
+  {
+   "id": "MA.11.1",
+   "name": "第一类曲线曲面积分",
+   "kind": "概念",
+   "note": "",
+   "course": "MA"
+  },
+  {
+   "id": "MA.11.2",
+   "name": "第二类曲线曲面积分",
+   "kind": "概念",
+   "note": "向量场的环量与通量",
+   "course": "MA"
+  },
+  {
+   "id": "MA.11.3",
+   "name": "格林公式",
+   "kind": "定理",
+   "note": "",
+   "course": "MA"
+  },
+  {
+   "id": "MA.11.4",
+   "name": "高斯公式与斯托克斯公式",
+   "kind": "定理",
+   "note": "散度、旋度；场论三定理",
+   "course": "MA"
+  },
+  {
+   "id": "MA.12.1",
+   "name": "数项级数",
+   "kind": "概念",
+   "note": "收敛判别法",
+   "course": "MA"
+  },
+  {
+   "id": "MA.12.2",
+   "name": "幂级数",
+   "kind": "概念",
+   "note": "收敛半径与收敛域",
+   "course": "MA"
+  },
+  {
+   "id": "MA.12.3",
+   "name": "函数展开成幂级数",
+   "kind": "方法",
+   "note": "",
+   "course": "MA"
+  },
+  {
+   "id": "MA.12.4",
+   "name": "傅里叶级数",
+   "kind": "方法",
+   "note": "三角正交基展开；周期信号的频域表示",
+   "course": "MA"
+  },
+  {
+   "id": "LA.1.1",
+   "name": "行列式定义与性质",
+   "kind": "概念",
+   "note": "n 阶行列式、按行（列）展开",
+   "course": "LA"
+  },
+  {
+   "id": "LA.1.2",
+   "name": "行列式计算",
+   "kind": "方法",
+   "note": "化三角、递推、范德蒙德",
+   "course": "LA"
+  },
+  {
+   "id": "LA.1.3",
+   "name": "克拉默法则",
+   "kind": "定理",
+   "note": "唯一解的行列式表示",
+   "course": "LA"
+  },
+  {
+   "id": "LA.2.1",
+   "name": "矩阵运算",
+   "kind": "方法",
+   "note": "加法、数乘、乘法、转置",
+   "course": "LA"
+  },
+  {
+   "id": "LA.2.2",
+   "name": "逆矩阵",
+   "kind": "概念",
+   "note": "伴随矩阵法、初等变换法",
+   "course": "LA"
+  },
+  {
+   "id": "LA.2.3",
+   "name": "分块矩阵",
+   "kind": "方法",
+   "note": "块运算与块对角化",
+   "course": "LA"
+  },
+  {
+   "id": "LA.3.1",
+   "name": "初等变换与初等矩阵",
+   "kind": "方法",
+   "note": "行阶梯形、行最简形",
+   "course": "LA"
+  },
+  {
+   "id": "LA.3.2",
+   "name": "矩阵的秩",
+   "kind": "概念",
+   "note": "行秩=列秩；秩与线性映射的像空间维数",
+   "course": "LA"
+  },
+  {
+   "id": "LA.3.3",
+   "name": "线性方程组解的判定",
+   "kind": "定理",
+   "note": "R(A)=R(A|b) 与解的唯一性/无穷多解",
+   "course": "LA"
+  },
+  {
+   "id": "LA.4.1",
+   "name": "向量组线性相关性",
+   "kind": "概念",
+   "note": "线性组合与线性表示",
+   "course": "LA"
+  },
+  {
+   "id": "LA.4.2",
+   "name": "极大无关组与向量组的秩",
+   "kind": "概念",
+   "note": "",
+   "course": "LA"
+  },
+  {
+   "id": "LA.4.3",
+   "name": "向量空间与基",
+   "kind": "概念",
+   "note": "维数、坐标",
+   "course": "LA"
+  },
+  {
+   "id": "LA.4.4",
+   "name": "线性方程组解的结构",
+   "kind": "定理",
+   "note": "基础解系、通解",
+   "course": "LA"
+  },
+  {
+   "id": "LA.5.1",
+   "name": "内积与正交化",
+   "kind": "方法",
+   "note": "施密特正交化、正交矩阵；内积空间雏形",
+   "course": "LA"
+  },
+  {
+   "id": "LA.5.2",
+   "name": "特征值与特征向量",
+   "kind": "概念",
+   "note": "特征多项式",
+   "course": "LA"
+  },
+  {
+   "id": "LA.5.3",
+   "name": "相似矩阵与对角化",
+   "kind": "定理",
+   "note": "可对角化判据",
+   "course": "LA"
+  },
+  {
+   "id": "LA.5.4",
+   "name": "实对称矩阵对角化",
+   "kind": "定理",
+   "note": "正交相似对角化，谱分解的离散形式",
+   "course": "LA"
+  },
+  {
+   "id": "LA.5.5",
+   "name": "二次型与标准形",
+   "kind": "方法",
+   "note": "配方法、正交变换法",
+   "course": "LA"
+  },
+  {
+   "id": "LA.5.6",
+   "name": "正定性",
+   "kind": "概念",
+   "note": "顺序主子式判据；半正定的工程含义",
+   "course": "LA"
+  },
+  {
+   "id": "LA.6.1",
+   "name": "线性空间",
+   "kind": "概念",
+   "note": "公理化定义",
+   "course": "LA"
+  },
+  {
+   "id": "LA.6.2",
+   "name": "基变换与坐标变换",
+   "kind": "方法",
+   "note": "过渡矩阵",
+   "course": "LA"
+  },
+  {
+   "id": "LA.6.3",
+   "name": "线性变换及其矩阵表示",
+   "kind": "定理",
+   "note": "线性映射与矩阵的同构",
+   "course": "LA"
+  },
+  {
+   "id": "PR.1.1",
+   "name": "样本空间与随机事件",
+   "kind": "概念",
+   "note": "事件的关系与运算",
+   "course": "PR"
+  },
+  {
+   "id": "PR.1.2",
+   "name": "古典概型与几何概型",
+   "kind": "方法",
+   "note": "",
+   "course": "PR"
+  },
+  {
+   "id": "PR.1.3",
+   "name": "条件概率",
+   "kind": "概念",
+   "note": "P(A|B)=P(AB)/P(B)",
+   "course": "PR"
+  },
+  {
+   "id": "PR.1.4",
+   "name": "全概率公式与贝叶斯公式",
+   "kind": "定理",
+   "note": "由因推果与由果溯因",
+   "course": "PR"
+  },
+  {
+   "id": "PR.1.5",
+   "name": "事件的独立性",
+   "kind": "概念",
+   "note": "",
+   "course": "PR"
+  },
+  {
+   "id": "PR.2.1",
+   "name": "随机变量与分布函数",
+   "kind": "概念",
+   "note": "F(x)=P(X≤x)",
+   "course": "PR"
+  },
+  {
+   "id": "PR.2.2",
+   "name": "离散型随机变量",
+   "kind": "概念",
+   "note": "分布律",
+   "course": "PR"
+  },
+  {
+   "id": "PR.2.3",
+   "name": "连续型随机变量与密度",
+   "kind": "概念",
+   "note": "",
+   "course": "PR"
+  },
+  {
+   "id": "PR.2.4",
+   "name": "常见分布",
+   "kind": "概念",
+   "note": "二项、泊松、均匀、指数、正态",
+   "course": "PR"
+  },
+  {
+   "id": "PR.2.5",
+   "name": "随机变量函数的分布",
+   "kind": "方法",
+   "note": "密度变换公式（含雅可比）",
+   "course": "PR"
+  },
+  {
+   "id": "PR.3.1",
+   "name": "二维随机变量联合分布",
+   "kind": "概念",
+   "note": "",
+   "course": "PR"
+  },
+  {
+   "id": "PR.3.2",
+   "name": "边缘分布",
+   "kind": "方法",
+   "note": "",
+   "course": "PR"
+  },
+  {
+   "id": "PR.3.3",
+   "name": "条件分布",
+   "kind": "概念",
+   "note": "",
+   "course": "PR"
+  },
+  {
+   "id": "PR.3.4",
+   "name": "随机变量的独立性",
+   "kind": "概念",
+   "note": "f(x,y)=f_X(x)f_Y(y)",
+   "course": "PR"
+  },
+  {
+   "id": "PR.3.5",
+   "name": "二维随机变量函数的分布",
+   "kind": "方法",
+   "note": "和的分布即卷积",
+   "course": "PR"
+  },
+  {
+   "id": "PR.4.1",
+   "name": "数学期望",
+   "kind": "概念",
+   "note": "线性性与 LOTUS 公式",
+   "course": "PR"
+  },
+  {
+   "id": "PR.4.2",
+   "name": "方差",
+   "kind": "概念",
+   "note": "D(X)=E(X²)-[E(X)]²",
+   "course": "PR"
+  },
+  {
+   "id": "PR.4.3",
+   "name": "协方差与相关系数",
+   "kind": "概念",
+   "note": "线性相关程度的度量",
+   "course": "PR"
+  },
+  {
+   "id": "PR.4.4",
+   "name": "矩与协方差矩阵",
+   "kind": "概念",
+   "note": "协方差矩阵半正定；多元统计的入口",
+   "course": "PR"
+  },
+  {
+   "id": "PR.4.5",
+   "name": "切比雪夫不等式",
+   "kind": "定理",
+   "note": "",
+   "course": "PR"
+  },
+  {
+   "id": "PR.5.1",
+   "name": "大数定律",
+   "kind": "定理",
+   "note": "频率稳定于概率",
+   "course": "PR"
+  },
+  {
+   "id": "PR.5.2",
+   "name": "中心极限定理",
+   "kind": "定理",
+   "note": "独立同分布和的渐近正态性",
+   "course": "PR"
+  },
+  {
+   "id": "PR.6.1",
+   "name": "总体与样本",
+   "kind": "概念",
+   "note": "简单随机样本",
+   "course": "PR"
+  },
+  {
+   "id": "PR.6.2",
+   "name": "统计量与经验分布",
+   "kind": "概念",
+   "note": "样本均值、样本方差",
+   "course": "PR"
+  },
+  {
+   "id": "PR.6.3",
+   "name": "三大抽样分布",
+   "kind": "概念",
+   "note": "χ²、t、F 分布",
+   "course": "PR"
+  },
+  {
+   "id": "PR.6.4",
+   "name": "正态总体统计量的分布",
+   "kind": "定理",
+   "note": "抽样分布定理",
+   "course": "PR"
+  },
+  {
+   "id": "PR.7.1",
+   "name": "矩估计",
+   "kind": "方法",
+   "note": "",
+   "course": "PR"
+  },
+  {
+   "id": "PR.7.2",
+   "name": "极大似然估计",
+   "kind": "方法",
+   "note": "对数似然求极值",
+   "course": "PR"
+  },
+  {
+   "id": "PR.7.3",
+   "name": "估计量的评价标准",
+   "kind": "概念",
+   "note": "无偏、有效、一致",
+   "course": "PR"
+  },
+  {
+   "id": "PR.7.4",
+   "name": "区间估计",
+   "kind": "方法",
+   "note": "置信区间",
+   "course": "PR"
+  },
+  {
+   "id": "PR.8.1",
+   "name": "假设检验的基本原理",
+   "kind": "概念",
+   "note": "小概率原理、显著性水平",
+   "course": "PR"
+  },
+  {
+   "id": "PR.8.2",
+   "name": "正态总体的假设检验",
+   "kind": "方法",
+   "note": "u 检验、t 检验、χ² 检验、F 检验",
+   "course": "PR"
+  },
+  {
+   "id": "PR.8.3",
+   "name": "两类错误与功效",
+   "kind": "概念",
+   "note": "",
+   "course": "PR"
+  },
+  {
+   "id": "PR.8.4",
+   "name": "拟合优度检验",
+   "kind": "方法",
+   "note": "χ² 拟合检验",
+   "course": "PR"
+  },
+  {
+   "id": "PR.9.1",
+   "name": "单因素方差分析",
+   "kind": "方法",
+   "note": "",
+   "course": "PR"
+  },
+  {
+   "id": "PR.9.2",
+   "name": "一元线性回归",
+   "kind": "方法",
+   "note": "",
+   "course": "PR"
+  },
+  {
+   "id": "PR.9.3",
+   "name": "最小二乘估计",
+   "kind": "方法",
+   "note": "正规方程；与超定方程组、正交投影同源",
+   "course": "PR"
+  },
+  {
+   "id": "OPT.1",
+   "name": "凸集与凸函数",
+   "kind": "概念",
+   "note": "凸性的判别与保凸运算；局部最优即全局最优的前提",
+   "course": "OPT"
+  },
+  {
+   "id": "OPT.2",
+   "name": "无约束优化与梯度法",
+   "kind": "方法",
+   "note": "最速下降、步长准则、收敛性",
+   "course": "OPT"
+  },
+  {
+   "id": "OPT.3",
+   "name": "牛顿法与拟牛顿法",
+   "kind": "方法",
+   "note": "二阶信息、BFGS、L-BFGS",
+   "course": "OPT"
+  },
+  {
+   "id": "OPT.4",
+   "name": "共轭梯度与信赖域",
+   "kind": "方法",
+   "note": "大规模问题的内存友好算法",
+   "course": "OPT"
+  },
+  {
+   "id": "OPT.5",
+   "name": "拉格朗日对偶",
+   "kind": "定理",
+   "note": "对偶函数、强对偶、Slater 条件",
+   "course": "OPT"
+  },
+  {
+   "id": "OPT.6",
+   "name": "KKT 条件",
+   "kind": "定理",
+   "note": "等式/不等式约束的统一最优性条件",
+   "course": "OPT"
+  },
+  {
+   "id": "OPT.7",
+   "name": "线性规划与单纯形法",
+   "kind": "方法",
+   "note": "顶点最优、对偶单纯形",
+   "course": "OPT"
+  },
+  {
+   "id": "OPT.8",
+   "name": "内点法",
+   "kind": "方法",
+   "note": "多项式时间算法",
+   "course": "OPT"
+  },
+  {
+   "id": "OPT.9",
+   "name": "整数规划与组合优化",
+   "kind": "方法",
+   "note": "分支定界、松弛",
+   "course": "OPT"
+  },
+  {
+   "id": "OPT.10",
+   "name": "随机梯度与 ADMM",
+   "kind": "方法",
+   "note": "大规模/分布式优化的工程算法",
+   "course": "OPT"
+  },
+  {
+   "id": "MAT.1",
+   "name": "矩阵分解（LU/QR）",
+   "kind": "方法",
+   "note": "高斯消元与正交化的矩阵形式",
+   "course": "MAT"
+  },
+  {
+   "id": "MAT.2",
+   "name": "奇异值分解",
+   "kind": "定理",
+   "note": "低秩逼近、广义逆、数值秩",
+   "course": "MAT"
+  },
+  {
+   "id": "MAT.3",
+   "name": "Cholesky 分解",
+   "kind": "方法",
+   "note": "正定矩阵的工程计算",
+   "course": "MAT"
+  },
+  {
+   "id": "MAT.4",
+   "name": "广义逆与最小二乘解",
+   "kind": "方法",
+   "note": "Moore-Penrose 逆",
+   "course": "MAT"
+  },
+  {
+   "id": "MAT.5",
+   "name": "矩阵范数与条件数",
+   "kind": "概念",
+   "note": "扰动敏感性与病态判定",
+   "course": "MAT"
+  },
+  {
+   "id": "MAT.6",
+   "name": "矩阵微分与 Kronecker 积",
+   "kind": "方法",
+   "note": "向量化求导，机器学习推导的必备工具",
+   "course": "MAT"
+  },
+  {
+   "id": "MAT.7",
+   "name": "特征值扰动与秩揭示",
+   "kind": "定理",
+   "note": "Weyl 不等式、谱隙",
+   "course": "MAT"
+  },
+  {
+   "id": "NUM.1",
+   "name": "误差与数值稳定性",
+   "kind": "概念",
+   "note": "截断误差、舍入误差、条件数",
+   "course": "NUM"
+  },
+  {
+   "id": "NUM.2",
+   "name": "插值与函数逼近",
+   "kind": "方法",
+   "note": "拉格朗日、牛顿、样条、最佳逼近",
+   "course": "NUM"
+  },
+  {
+   "id": "NUM.3",
+   "name": "数值积分",
+   "kind": "方法",
+   "note": "梯形、辛普森、高斯求积",
+   "course": "NUM"
+  },
+  {
+   "id": "NUM.4",
+   "name": "线性方程组迭代法",
+   "kind": "方法",
+   "note": "Jacobi、Gauss-Seidel、共轭梯度",
+   "course": "NUM"
+  },
+  {
+   "id": "NUM.5",
+   "name": "特征值数值算法",
+   "kind": "方法",
+   "note": "幂法、QR 算法",
+   "course": "NUM"
+  },
+  {
+   "id": "NUM.6",
+   "name": "常微分方程数值解",
+   "kind": "方法",
+   "note": "欧拉法、Runge-Kutta、刚性方程",
+   "course": "NUM"
+  },
+  {
+   "id": "NUM.7",
+   "name": "蒙特卡洛方法",
+   "kind": "方法",
+   "note": "随机抽样、方差缩减、置信区间",
+   "course": "NUM"
+  },
+  {
+   "id": "STO.1",
+   "name": "随机过程基本概念",
+   "kind": "概念",
+   "note": "族、有限维分布、平稳性",
+   "course": "STO"
+  },
+  {
+   "id": "STO.2",
+   "name": "马尔可夫链",
+   "kind": "概念",
+   "note": "转移矩阵、平稳分布、遍历性",
+   "course": "STO"
+  },
+  {
+   "id": "STO.3",
+   "name": "泊松过程",
+   "kind": "概念",
+   "note": "到达过程建模",
+   "course": "STO"
+  },
+  {
+   "id": "STO.4",
+   "name": "排队论",
+   "kind": "方法",
+   "note": "M/M/1、M/M/c、Little 公式",
+   "course": "STO"
+  },
+  {
+   "id": "STO.5",
+   "name": "平稳过程与功率谱",
+   "kind": "概念",
+   "note": "相关函数、谱密度",
+   "course": "STO"
+  },
+  {
+   "id": "STO.6",
+   "name": "鞅与停时",
+   "kind": "概念",
+   "note": "可选停时定理",
+   "course": "STO"
+  },
+  {
+   "id": "GRP.1",
+   "name": "图的基本概念",
+   "kind": "概念",
+   "note": "顶点、边、度、连通、邻接矩阵",
+   "course": "GRP"
+  },
+  {
+   "id": "GRP.2",
+   "name": "树与最短路",
+   "kind": "方法",
+   "note": "Dijkstra、Bellman-Ford、最小生成树",
+   "course": "GRP"
+  },
+  {
+   "id": "GRP.3",
+   "name": "网络流与最大流最小割",
+   "kind": "定理",
+   "note": "Ford-Fulkerson、割容量",
+   "course": "GRP"
+  },
+  {
+   "id": "GRP.4",
+   "name": "匹配与覆盖",
+   "kind": "方法",
+   "note": "二分图匹配、匈牙利算法",
+   "course": "GRP"
+  },
+  {
+   "id": "GRP.5",
+   "name": "谱图理论与复杂网络",
+   "kind": "概念",
+   "note": "拉普拉斯矩阵、代数连通度、小世界",
+   "course": "GRP"
+  },
+  {
+   "id": "INF.1",
+   "name": "熵与互信息",
+   "kind": "概念",
+   "note": "不确定性与信息量的度量",
+   "course": "INF"
+  },
+  {
+   "id": "INF.2",
+   "name": "信道容量",
+   "kind": "定理",
+   "note": "香农公式、容量—带宽—信噪比",
+   "course": "INF"
+  },
+  {
+   "id": "INF.3",
+   "name": "率失真理论",
+   "kind": "定理",
+   "note": "有损压缩的极限",
+   "course": "INF"
+  },
+  {
+   "id": "INF.4",
+   "name": "信源编码",
+   "kind": "方法",
+   "note": "霍夫曼、算术编码",
+   "course": "INF"
+  },
+  {
+   "id": "INF.5",
+   "name": "信道编码与有限域",
+   "kind": "方法",
+   "note": "线性分组码、卷积码、LDPC、极化码",
+   "course": "INF"
+  },
+  {
+   "id": "FUN.1",
+   "name": "复变函数",
+   "kind": "概念",
+   "note": "解析函数、留数、保角映射",
+   "course": "FUN"
+  },
+  {
+   "id": "FUN.2",
+   "name": "傅里叶变换",
+   "kind": "方法",
+   "note": "连续/离散、性质与卷积定理",
+   "course": "FUN"
+  },
+  {
+   "id": "FUN.3",
+   "name": "拉普拉斯变换",
+   "kind": "方法",
+   "note": "系统函数、稳定性判据",
+   "course": "FUN"
+  },
+  {
+   "id": "FUN.4",
+   "name": "Z 变换",
+   "kind": "方法",
+   "note": "离散系统分析",
+   "course": "FUN"
+  },
+  {
+   "id": "FUN.5",
+   "name": "内积空间与正交展开",
+   "kind": "概念",
+   "note": "希尔伯特空间、完备正交基、广义傅里叶级数",
+   "course": "FUN"
+  },
+  {
+   "id": "FUN.6",
+   "name": "小波与多分辨率分析",
+   "kind": "方法",
+   "note": "时频局部化",
+   "course": "FUN"
+  },
+  {
+   "id": "FUN.7",
+   "name": "变分法",
+   "kind": "方法",
+   "note": "泛函极值、欧拉—拉格朗日方程",
+   "course": "FUN"
+  },
+  {
+   "id": "MLM.1",
+   "name": "概率图模型",
+   "kind": "概念",
+   "note": "有向/无向图、条件独立性",
+   "course": "MLM"
+  },
+  {
+   "id": "MLM.2",
+   "name": "EM 算法",
+   "kind": "方法",
+   "note": "隐变量模型的最大似然",
+   "course": "MLM"
+  },
+  {
+   "id": "MLM.3",
+   "name": "变分推断",
+   "kind": "方法",
+   "note": "KL 散度、平均场近似",
+   "course": "MLM"
+  },
+  {
+   "id": "MLM.4",
+   "name": "MCMC 采样",
+   "kind": "方法",
+   "note": "Metropolis-Hastings、Gibbs",
+   "course": "MLM"
+  },
+  {
+   "id": "MLM.5",
+   "name": "核方法与再生核希尔伯特空间",
+   "kind": "概念",
+   "note": "核技巧的数学基础",
+   "course": "MLM"
+  },
+  {
+   "id": "MLM.6",
+   "name": "矩阵微积分",
+   "kind": "方法",
+   "note": "迹技巧、向量化求导",
+   "course": "MLM"
+  },
+  {
+   "id": "APP.SS.1",
+   "name": "连续与离散信号",
+   "kind": "专业应用",
+   "note": "《信号与系统》",
+   "course": "APP"
+  },
+  {
+   "id": "APP.SS.2",
+   "name": "LTI 系统与卷积",
+   "kind": "专业应用",
+   "note": "《信号与系统》",
+   "course": "APP"
+  },
+  {
+   "id": "APP.SS.3",
+   "name": "傅里叶变换与频谱",
+   "kind": "专业应用",
+   "note": "《信号与系统》",
+   "course": "APP"
+  },
+  {
+   "id": "APP.SS.4",
+   "name": "拉普拉斯变换与系统函数",
+   "kind": "专业应用",
+   "note": "《信号与系统》",
+   "course": "APP"
+  },
+  {
+   "id": "APP.SS.5",
+   "name": "Z 变换与离散系统",
+   "kind": "专业应用",
+   "note": "《数字信号处理》",
+   "course": "APP"
+  },
+  {
+   "id": "APP.SS.6",
+   "name": "抽样定理",
+   "kind": "专业应用",
+   "note": "《信号与系统》",
+   "course": "APP"
+  },
+  {
+   "id": "APP.CM.1",
+   "name": "模拟与数字调制",
+   "kind": "专业应用",
+   "note": "《通信原理》",
+   "course": "APP"
+  },
+  {
+   "id": "APP.CM.2",
+   "name": "AWGN 信道与误码率",
+   "kind": "专业应用",
+   "note": "《通信原理》",
+   "course": "APP"
+  },
+  {
+   "id": "APP.CM.3",
+   "name": "信道编码",
+   "kind": "专业应用",
+   "note": "《信息论与编码》",
+   "course": "APP"
+  },
+  {
+   "id": "APP.CM.4",
+   "name": "信道估计与均衡",
+   "kind": "专业应用",
+   "note": "《通信原理》",
+   "course": "APP"
+  },
+  {
+   "id": "APP.MIMO.1",
+   "name": "MIMO 信道矩阵模型",
+   "kind": "专业应用",
+   "note": "《MIMO 通信》",
+   "course": "APP"
+  },
+  {
+   "id": "APP.MIMO.2",
+   "name": "迫零与 MMSE 接收",
+   "kind": "专业应用",
+   "note": "《MIMO 通信》",
+   "course": "APP"
+  },
+  {
+   "id": "APP.MIMO.3",
+   "name": "SVD 预编码",
+   "kind": "专业应用",
+   "note": "《MIMO 通信》",
+   "course": "APP"
+  },
+  {
+   "id": "APP.MIMO.4",
+   "name": "注水功率分配",
+   "kind": "专业应用",
+   "note": "《MIMO 通信》",
+   "course": "APP"
+  },
+  {
+   "id": "APP.MIMO.5",
+   "name": "大规模 MIMO 与随机矩阵",
+   "kind": "专业应用",
+   "note": "《MIMO 通信》",
+   "course": "APP"
+  },
+  {
+   "id": "APP.DSP.1",
+   "name": "DFT 与 FFT",
+   "kind": "专业应用",
+   "note": "《数字信号处理》",
+   "course": "APP"
+  },
+  {
+   "id": "APP.DSP.2",
+   "name": "数字滤波器设计",
+   "kind": "专业应用",
+   "note": "《数字信号处理》",
+   "course": "APP"
+  },
+  {
+   "id": "APP.DSP.3",
+   "name": "自适应滤波",
+   "kind": "专业应用",
+   "note": "《自适应信号处理》",
+   "course": "APP"
+  },
+  {
+   "id": "APP.EST.1",
+   "name": "信号检测（MAP/ML）",
+   "kind": "专业应用",
+   "note": "《通信原理》",
+   "course": "APP"
+  },
+  {
+   "id": "APP.EST.2",
+   "name": "参数估计与 CRB",
+   "kind": "专业应用",
+   "note": "《信号检测与估计》",
+   "course": "APP"
+  },
+  {
+   "id": "APP.EST.3",
+   "name": "卡尔曼滤波",
+   "kind": "专业应用",
+   "note": "《信号检测与估计》",
+   "course": "APP"
+  },
+  {
+   "id": "APP.CD.1",
+   "name": "变换编码（DCT/KLT）",
+   "kind": "专业应用",
+   "note": "《信息论与编码》",
+   "course": "APP"
+  },
+  {
+   "id": "APP.CD.2",
+   "name": "量化与率失真",
+   "kind": "专业应用",
+   "note": "《信息论与编码》",
+   "course": "APP"
+  },
+  {
+   "id": "APP.LOC.1",
+   "name": "无线定位与测距",
+   "kind": "专业应用",
+   "note": "《无线定位技术》",
+   "course": "APP"
+  },
+  {
+   "id": "APP.NET.1",
+   "name": "网络拓扑与图模型",
+   "kind": "专业应用",
+   "note": "《计算机网络》",
+   "course": "APP"
+  },
+  {
+   "id": "APP.NET.2",
+   "name": "路由算法",
+   "kind": "专业应用",
+   "note": "《计算机网络》",
+   "course": "APP"
+  },
+  {
+   "id": "APP.NET.3",
+   "name": "流量工程与网络流",
+   "kind": "专业应用",
+   "note": "《网络优化》",
+   "course": "APP"
+  },
+  {
+   "id": "APP.NET.4",
+   "name": "拥塞控制与对偶分解",
+   "kind": "专业应用",
+   "note": "《网络优化》",
+   "course": "APP"
+  },
+  {
+   "id": "APP.NET.5",
+   "name": "排队与性能分析",
+   "kind": "专业应用",
+   "note": "《网络性能分析》",
+   "course": "APP"
+  },
+  {
+   "id": "APP.NET.6",
+   "name": "网络可靠性与随机图",
+   "kind": "专业应用",
+   "note": "《网络可靠性》",
+   "course": "APP"
+  },
+  {
+   "id": "APP.ML.1",
+   "name": "线性与逻辑回归",
+   "kind": "专业应用",
+   "note": "《机器学习》",
+   "course": "APP"
+  },
+  {
+   "id": "APP.ML.2",
+   "name": "SVM 与核方法",
+   "kind": "专业应用",
+   "note": "《机器学习》",
+   "course": "APP"
+  },
+  {
+   "id": "APP.ML.3",
+   "name": "正则化与偏差—方差",
+   "kind": "专业应用",
+   "note": "《机器学习》",
+   "course": "APP"
+  },
+  {
+   "id": "APP.ML.4",
+   "name": "PCA 与降维",
+   "kind": "专业应用",
+   "note": "《机器学习》",
+   "course": "APP"
+  },
+  {
+   "id": "APP.ML.5",
+   "name": "EM 与混合模型",
+   "kind": "专业应用",
+   "note": "《机器学习》",
+   "course": "APP"
+  },
+  {
+   "id": "APP.ML.6",
+   "name": "概率图模型与 HMM",
+   "kind": "专业应用",
+   "note": "《机器学习》",
+   "course": "APP"
+  },
+  {
+   "id": "APP.DL.1",
+   "name": "反向传播",
+   "kind": "专业应用",
+   "note": "《深度学习》",
+   "course": "APP"
+  },
+  {
+   "id": "APP.DL.2",
+   "name": "优化器（SGD/Adam）",
+   "kind": "专业应用",
+   "note": "《深度学习》",
+   "course": "APP"
+  },
+  {
+   "id": "APP.DL.3",
+   "name": "卷积神经网络",
+   "kind": "专业应用",
+   "note": "《深度学习》",
+   "course": "APP"
+  },
+  {
+   "id": "APP.DL.4",
+   "name": "注意力机制",
+   "kind": "专业应用",
+   "note": "《深度学习》",
+   "course": "APP"
+  },
+  {
+   "id": "APP.RL.1",
+   "name": "MDP 与 Bellman 方程",
+   "kind": "专业应用",
+   "note": "《强化学习》",
+   "course": "APP"
+  },
+  {
+   "id": "APP.DS.1",
+   "name": "统计推断与假设检验",
+   "kind": "专业应用",
+   "note": "《应用统计》",
+   "course": "APP"
+  },
+  {
+   "id": "APP.DS.2",
+   "name": "回归与方差分析",
+   "kind": "专业应用",
+   "note": "《应用统计》",
+   "course": "APP"
+  },
+  {
+   "id": "APP.DS.3",
+   "name": "高维数据与矩阵分解",
+   "kind": "专业应用",
+   "note": "《数据挖掘》",
+   "course": "APP"
+  },
+  {
+   "id": "APP.DS.4",
+   "name": "时间序列与谱分析",
+   "kind": "专业应用",
+   "note": "《时间序列分析》",
+   "course": "APP"
+  },
+  {
+   "id": "APP.DS.5",
+   "name": "蒙特卡洛与仿真",
+   "kind": "专业应用",
+   "note": "《统计计算》",
+   "course": "APP"
+  },
+  {
+   "id": "APP.DS.6",
+   "name": "实验设计与 A/B 检验",
+   "kind": "专业应用",
+   "note": "《应用统计》",
+   "course": "APP"
+  },
+  {
+   "id": "APP.REC.1",
+   "name": "协同过滤与隐语义模型",
+   "kind": "专业应用",
+   "note": "《推荐系统》",
+   "course": "APP"
+  }
+ ],
+ "edges": [
+  {
+   "s": "MA.1.1",
+   "t": "MA.1.2",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.1.2",
+   "t": "MA.1.3",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.1.3",
+   "t": "MA.1.4",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.1.3",
+   "t": "MA.1.5",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.1.5",
+   "t": "MA.1.6",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.1.4",
+   "t": "MA.1.6",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.1.6",
+   "t": "MA.1.7",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.1.7",
+   "t": "MA.1.8",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.1.7",
+   "t": "MA.2.1",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.2.1",
+   "t": "MA.2.2",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.2.2",
+   "t": "MA.2.3",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.2.2",
+   "t": "MA.2.4",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.2.1",
+   "t": "MA.2.5",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.2.5",
+   "t": "MA.2.4",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.2.1",
+   "t": "MA.3.1",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.2.3",
+   "t": "MA.3.1",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.3.1",
+   "t": "MA.3.2",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.3.1",
+   "t": "MA.3.3",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.2.3",
+   "t": "MA.3.3",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.3.1",
+   "t": "MA.3.4",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.2.3",
+   "t": "MA.3.5",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.2.3",
+   "t": "MA.3.6",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.3.3",
+   "t": "MA.3.7",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.2.5",
+   "t": "MA.3.7",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.2.2",
+   "t": "MA.4.1",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.4.1",
+   "t": "MA.4.2",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.4.1",
+   "t": "MA.4.3",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.4.2",
+   "t": "MA.4.4",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.4.3",
+   "t": "MA.4.4",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.4.1",
+   "t": "MA.5.1",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.5.1",
+   "t": "MA.5.2",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.5.2",
+   "t": "MA.5.3",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.5.1",
+   "t": "MA.5.4",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.5.2",
+   "t": "MA.5.4",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.5.2",
+   "t": "MA.5.5",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.5.2",
+   "t": "MA.6.1",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.5.3",
+   "t": "MA.6.1",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.5.2",
+   "t": "MA.6.2",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.6.1",
+   "t": "MA.6.3",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.6.2",
+   "t": "MA.6.3",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.4.1",
+   "t": "MA.7.1",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.4.2",
+   "t": "MA.7.1",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.7.1",
+   "t": "MA.7.2",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.7.1",
+   "t": "MA.7.3",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.7.1",
+   "t": "MA.7.4",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.7.3",
+   "t": "MA.7.4",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.6.2",
+   "t": "MA.7.4",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.8.1",
+   "t": "MA.8.2",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.8.1",
+   "t": "MA.8.3",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.8.1",
+   "t": "MA.8.4",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.8.2",
+   "t": "MA.9.6",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.8.3",
+   "t": "MA.9.6",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.2.1",
+   "t": "MA.9.1",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.9.1",
+   "t": "MA.9.2",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.2.2",
+   "t": "MA.9.3",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.9.2",
+   "t": "MA.9.3",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.9.2",
+   "t": "MA.9.4",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.9.1",
+   "t": "MA.9.5",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.3.4",
+   "t": "MA.9.5",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.9.5",
+   "t": "MA.9.6",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.5.1",
+   "t": "MA.10.1",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.10.1",
+   "t": "MA.10.2",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.10.1",
+   "t": "MA.10.3",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.1.1",
+   "t": "MA.10.3",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.10.1",
+   "t": "MA.10.4",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.10.2",
+   "t": "MA.10.4",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.10.1",
+   "t": "MA.11.1",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.8.1",
+   "t": "MA.11.2",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.11.1",
+   "t": "MA.11.2",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.11.2",
+   "t": "MA.11.3",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.11.3",
+   "t": "MA.11.4",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.11.2",
+   "t": "MA.11.4",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.1.2",
+   "t": "MA.12.1",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.5.4",
+   "t": "MA.12.1",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.12.1",
+   "t": "MA.12.2",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.3.3",
+   "t": "MA.12.3",
+   "type": "cross",
+   "note": "泰勒多项式与幂级数展开：局部逼近与整段表示的统一"
+  },
+  {
+   "s": "MA.12.2",
+   "t": "MA.12.3",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.3.3",
+   "t": "MA.12.4",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.5.3",
+   "t": "MA.12.4",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "LA.1.1",
+   "t": "LA.1.2",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "LA.1.2",
+   "t": "LA.1.3",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "LA.1.1",
+   "t": "LA.2.1",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "LA.2.1",
+   "t": "LA.2.2",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "LA.2.1",
+   "t": "LA.2.3",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "LA.2.1",
+   "t": "LA.3.1",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "LA.3.1",
+   "t": "LA.3.2",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "LA.3.2",
+   "t": "LA.3.3",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "LA.3.1",
+   "t": "LA.4.1",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "LA.4.1",
+   "t": "LA.4.2",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "LA.4.2",
+   "t": "LA.4.3",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "LA.3.3",
+   "t": "LA.4.4",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "LA.4.2",
+   "t": "LA.4.4",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "LA.4.3",
+   "t": "LA.5.1",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "LA.1.1",
+   "t": "LA.5.2",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "LA.5.1",
+   "t": "LA.5.3",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "LA.5.2",
+   "t": "LA.5.3",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "LA.5.2",
+   "t": "LA.5.4",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "LA.5.1",
+   "t": "LA.5.4",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "LA.5.4",
+   "t": "LA.5.5",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "LA.4.4",
+   "t": "LA.5.5",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "LA.5.5",
+   "t": "LA.5.6",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "LA.4.3",
+   "t": "LA.6.1",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "LA.6.1",
+   "t": "LA.6.2",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "LA.6.1",
+   "t": "LA.6.3",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "LA.5.3",
+   "t": "LA.6.3",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "PR.1.1",
+   "t": "PR.1.2",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "PR.1.1",
+   "t": "PR.1.3",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "PR.1.3",
+   "t": "PR.1.4",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "PR.1.2",
+   "t": "PR.1.5",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "PR.1.3",
+   "t": "PR.1.5",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "PR.1.1",
+   "t": "PR.2.1",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "PR.2.1",
+   "t": "PR.2.2",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "PR.2.1",
+   "t": "PR.2.3",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "PR.2.2",
+   "t": "PR.2.4",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "PR.2.3",
+   "t": "PR.2.4",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "PR.2.1",
+   "t": "PR.2.5",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.5.3",
+   "t": "PR.2.5",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "PR.2.1",
+   "t": "PR.3.1",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "PR.3.1",
+   "t": "PR.3.2",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "PR.3.1",
+   "t": "PR.3.3",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "PR.3.2",
+   "t": "PR.3.4",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "PR.3.3",
+   "t": "PR.3.4",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "PR.3.1",
+   "t": "PR.3.5",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "PR.2.5",
+   "t": "PR.3.5",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.10.1",
+   "t": "PR.3.5",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "PR.2.4",
+   "t": "PR.4.1",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "PR.4.1",
+   "t": "PR.4.2",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "PR.4.1",
+   "t": "PR.4.3",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "PR.4.2",
+   "t": "PR.4.3",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "PR.4.3",
+   "t": "PR.4.4",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "PR.4.2",
+   "t": "PR.4.5",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "PR.4.2",
+   "t": "PR.5.1",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "PR.4.5",
+   "t": "PR.5.1",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "PR.4.1",
+   "t": "PR.5.2",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "PR.4.2",
+   "t": "PR.5.2",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "PR.2.1",
+   "t": "PR.6.1",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "PR.6.1",
+   "t": "PR.6.2",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "PR.2.4",
+   "t": "PR.6.3",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "PR.6.2",
+   "t": "PR.6.4",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "PR.6.3",
+   "t": "PR.6.4",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "PR.6.2",
+   "t": "PR.7.1",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "PR.4.1",
+   "t": "PR.7.1",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "PR.7.1",
+   "t": "PR.7.2",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "PR.2.3",
+   "t": "PR.7.2",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.9.5",
+   "t": "PR.7.2",
+   "type": "cross",
+   "note": "极大似然估计是对数似然的多元极值问题"
+  },
+  {
+   "s": "PR.7.1",
+   "t": "PR.7.3",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "PR.7.2",
+   "t": "PR.7.3",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "PR.6.4",
+   "t": "PR.7.4",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "PR.7.3",
+   "t": "PR.7.4",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "PR.6.4",
+   "t": "PR.8.1",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "PR.8.1",
+   "t": "PR.8.2",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "PR.7.3",
+   "t": "PR.8.2",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "PR.8.1",
+   "t": "PR.8.3",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "PR.8.2",
+   "t": "PR.8.4",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "PR.8.1",
+   "t": "PR.9.1",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "PR.6.3",
+   "t": "PR.9.1",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "PR.9.1",
+   "t": "PR.9.2",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "PR.9.2",
+   "t": "PR.9.3",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "LA.3.3",
+   "t": "PR.9.3",
+   "type": "cross",
+   "note": "超定方程组无精确解时转为最小二乘，正规方程即法方程"
+  },
+  {
+   "s": "OPT.1",
+   "t": "OPT.2",
+   "type": "gap",
+   "note": ""
+  },
+  {
+   "s": "OPT.2",
+   "t": "OPT.3",
+   "type": "gap",
+   "note": ""
+  },
+  {
+   "s": "OPT.3",
+   "t": "OPT.4",
+   "type": "gap",
+   "note": ""
+  },
+  {
+   "s": "OPT.1",
+   "t": "OPT.5",
+   "type": "gap",
+   "note": ""
+  },
+  {
+   "s": "OPT.5",
+   "t": "OPT.6",
+   "type": "gap",
+   "note": ""
+  },
+  {
+   "s": "OPT.1",
+   "t": "OPT.7",
+   "type": "gap",
+   "note": ""
+  },
+  {
+   "s": "OPT.7",
+   "t": "OPT.8",
+   "type": "gap",
+   "note": ""
+  },
+  {
+   "s": "OPT.7",
+   "t": "OPT.9",
+   "type": "gap",
+   "note": ""
+  },
+  {
+   "s": "OPT.2",
+   "t": "OPT.10",
+   "type": "gap",
+   "note": ""
+  },
+  {
+   "s": "OPT.6",
+   "t": "OPT.10",
+   "type": "gap",
+   "note": ""
+  },
+  {
+   "s": "MAT.1",
+   "t": "MAT.2",
+   "type": "gap",
+   "note": ""
+  },
+  {
+   "s": "MAT.1",
+   "t": "MAT.3",
+   "type": "gap",
+   "note": ""
+  },
+  {
+   "s": "MAT.2",
+   "t": "MAT.4",
+   "type": "gap",
+   "note": ""
+  },
+  {
+   "s": "MAT.2",
+   "t": "MAT.5",
+   "type": "gap",
+   "note": ""
+  },
+  {
+   "s": "MAT.2",
+   "t": "MAT.7",
+   "type": "gap",
+   "note": ""
+  },
+  {
+   "s": "MAT.1",
+   "t": "MAT.6",
+   "type": "gap",
+   "note": ""
+  },
+  {
+   "s": "NUM.1",
+   "t": "NUM.2",
+   "type": "gap",
+   "note": ""
+  },
+  {
+   "s": "NUM.2",
+   "t": "NUM.3",
+   "type": "gap",
+   "note": ""
+  },
+  {
+   "s": "NUM.1",
+   "t": "NUM.4",
+   "type": "gap",
+   "note": ""
+  },
+  {
+   "s": "MAT.1",
+   "t": "NUM.4",
+   "type": "gap",
+   "note": ""
+  },
+  {
+   "s": "NUM.4",
+   "t": "NUM.5",
+   "type": "gap",
+   "note": ""
+  },
+  {
+   "s": "NUM.1",
+   "t": "NUM.6",
+   "type": "gap",
+   "note": ""
+  },
+  {
+   "s": "NUM.1",
+   "t": "NUM.7",
+   "type": "gap",
+   "note": ""
+  },
+  {
+   "s": "STO.1",
+   "t": "STO.2",
+   "type": "gap",
+   "note": ""
+  },
+  {
+   "s": "STO.1",
+   "t": "STO.3",
+   "type": "gap",
+   "note": ""
+  },
+  {
+   "s": "STO.3",
+   "t": "STO.4",
+   "type": "gap",
+   "note": ""
+  },
+  {
+   "s": "STO.2",
+   "t": "STO.4",
+   "type": "gap",
+   "note": ""
+  },
+  {
+   "s": "STO.1",
+   "t": "STO.5",
+   "type": "gap",
+   "note": ""
+  },
+  {
+   "s": "STO.1",
+   "t": "STO.6",
+   "type": "gap",
+   "note": ""
+  },
+  {
+   "s": "GRP.1",
+   "t": "GRP.2",
+   "type": "gap",
+   "note": ""
+  },
+  {
+   "s": "GRP.1",
+   "t": "GRP.3",
+   "type": "gap",
+   "note": ""
+  },
+  {
+   "s": "GRP.2",
+   "t": "GRP.4",
+   "type": "gap",
+   "note": ""
+  },
+  {
+   "s": "GRP.1",
+   "t": "GRP.5",
+   "type": "gap",
+   "note": ""
+  },
+  {
+   "s": "MAT.7",
+   "t": "GRP.5",
+   "type": "gap",
+   "note": ""
+  },
+  {
+   "s": "INF.1",
+   "t": "INF.2",
+   "type": "gap",
+   "note": ""
+  },
+  {
+   "s": "INF.1",
+   "t": "INF.3",
+   "type": "gap",
+   "note": ""
+  },
+  {
+   "s": "INF.1",
+   "t": "INF.4",
+   "type": "gap",
+   "note": ""
+  },
+  {
+   "s": "INF.2",
+   "t": "INF.5",
+   "type": "gap",
+   "note": ""
+  },
+  {
+   "s": "FUN.1",
+   "t": "FUN.2",
+   "type": "gap",
+   "note": ""
+  },
+  {
+   "s": "FUN.1",
+   "t": "FUN.3",
+   "type": "gap",
+   "note": ""
+  },
+  {
+   "s": "FUN.2",
+   "t": "FUN.4",
+   "type": "gap",
+   "note": ""
+  },
+  {
+   "s": "FUN.2",
+   "t": "FUN.5",
+   "type": "gap",
+   "note": ""
+  },
+  {
+   "s": "FUN.5",
+   "t": "FUN.6",
+   "type": "gap",
+   "note": ""
+  },
+  {
+   "s": "FUN.5",
+   "t": "FUN.7",
+   "type": "gap",
+   "note": ""
+  },
+  {
+   "s": "MLM.1",
+   "t": "MLM.2",
+   "type": "gap",
+   "note": ""
+  },
+  {
+   "s": "MLM.2",
+   "t": "MLM.3",
+   "type": "gap",
+   "note": ""
+  },
+  {
+   "s": "MLM.3",
+   "t": "MLM.4",
+   "type": "gap",
+   "note": ""
+  },
+  {
+   "s": "MLM.6",
+   "t": "MLM.5",
+   "type": "gap",
+   "note": ""
+  },
+  {
+   "s": "MA.9.5",
+   "t": "OPT.1",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.9.4",
+   "t": "OPT.2",
+   "type": "cross",
+   "note": "负梯度方向即最速下降方向；梯度法是方向导数的算法化"
+  },
+  {
+   "s": "MA.3.3",
+   "t": "OPT.3",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "LA.5.6",
+   "t": "OPT.1",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "LA.3.3",
+   "t": "OPT.7",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "LA.2.2",
+   "t": "MAT.1",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "LA.5.4",
+   "t": "MAT.2",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "LA.5.6",
+   "t": "MAT.3",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "LA.3.2",
+   "t": "MAT.4",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "LA.5.1",
+   "t": "MAT.2",
+   "type": "cross",
+   "note": "正交对角化推广到非方阵即奇异值分解"
+  },
+  {
+   "s": "MA.5.2",
+   "t": "NUM.2",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.3.3",
+   "t": "NUM.2",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.5.3",
+   "t": "NUM.3",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "LA.3.3",
+   "t": "NUM.4",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.3.7",
+   "t": "NUM.4",
+   "type": "cross",
+   "note": "牛顿法既是一元方程求根算法，也是优化与非线性方程组的迭代框架"
+  },
+  {
+   "s": "MA.2.1",
+   "t": "NUM.1",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "PR.2.4",
+   "t": "STO.1",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "PR.4.4",
+   "t": "STO.5",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "PR.5.1",
+   "t": "STO.2",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "LA.2.1",
+   "t": "GRP.1",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.9.5",
+   "t": "GRP.3",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "PR.1.4",
+   "t": "INF.1",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "PR.4.1",
+   "t": "INF.1",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.12.4",
+   "t": "FUN.2",
+   "type": "cross",
+   "note": "周期信号→非周期信号：傅里叶级数到傅里叶变换"
+  },
+  {
+   "s": "MA.7.3",
+   "t": "FUN.3",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "PR.7.2",
+   "t": "MLM.2",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "PR.3.4",
+   "t": "MLM.1",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "LA.5.4",
+   "t": "MLM.6",
+   "type": "pre",
+   "note": ""
+  },
+  {
+   "s": "MA.12.4",
+   "t": "LA.5.1",
+   "type": "cross",
+   "note": "三角级数即内积空间中的正交展开：傅里叶系数由内积给出，与施密特正交化是同一操作"
+  },
+  {
+   "s": "LA.1.1",
+   "t": "MA.10.3",
+   "type": "cross",
+   "note": "行列式的几何意义即体积元伸缩率，雅可比正是其函数版本"
+  },
+  {
+   "s": "LA.5.6",
+   "t": "PR.4.4",
+   "type": "cross",
+   "note": "协方差矩阵半正定；正定判据直接用于协方差矩阵可逆性与分解"
+  },
+  {
+   "s": "LA.5.4",
+   "t": "PR.4.4",
+   "type": "cross",
+   "note": "协方差矩阵正交对角化即主成分分解"
+  },
+  {
+   "s": "LA.5.1",
+   "t": "PR.9.3",
+   "type": "cross",
+   "note": "最小二乘解是数据向量在列空间上的正交投影"
+  },
+  {
+   "s": "MA.9.4",
+   "t": "MA.9.2",
+   "type": "cross",
+   "note": "梯度是全微分（线性主部）的向量表示"
+  },
+  {
+   "s": "MA.9.5",
+   "t": "OPT.6",
+   "type": "cross",
+   "note": "拉格朗日乘数法是不等式约束 KKT 条件的等式特例"
+  },
+  {
+   "s": "MA.9.5",
+   "t": "OPT.7",
+   "type": "cross",
+   "note": "线性规划的顶点最优性可由多面体极值点性质说明"
+  },
+  {
+   "s": "PR.5.2",
+   "t": "NUM.7",
+   "type": "cross",
+   "note": "蒙特卡洛误差 O(1/√n) 由中心极限定理给出，并给出置信区间"
+  },
+  {
+   "s": "PR.3.5",
+   "t": "APP.SS.2",
+   "type": "cross",
+   "note": "独立随机变量和的分布与 LTI 系统卷积是同一运算"
+  },
+  {
+   "s": "PR.1.4",
+   "t": "PR.7.2",
+   "type": "cross",
+   "note": "先验均匀时后验众数即最大似然估计"
+  },
+  {
+   "s": "MA.5.2",
+   "t": "MA.7.1",
+   "type": "cross",
+   "note": "微分方程与积分方程互为两种表述"
+  },
+  {
+   "s": "MA.12.2",
+   "t": "FUN.3",
+   "type": "cross",
+   "note": "幂级数在复域的推广即拉普拉斯变换的收敛域理论"
+  },
+  {
+   "s": "LA.2.2",
+   "t": "MAT.5",
+   "type": "cross",
+   "note": "逆矩阵的存在性之外，还需条件数刻画求逆的数值可靠性"
+  },
+  {
+   "s": "LA.3.2",
+   "t": "APP.MIMO.1",
+   "type": "cross",
+   "note": "信道矩阵的秩决定 MIMO 空间复用的自由度"
+  },
+  {
+   "s": "PR.2.5",
+   "t": "MA.10.3",
+   "type": "cross",
+   "note": "随机变量函数的密度变换公式即雅可比行列式的应用"
+  },
+  {
+   "s": "MA.7.3",
+   "t": "APP.EST.3",
+   "type": "cross",
+   "note": "状态方程是微分方程的状态空间形式；离散化后进入卡尔曼滤波"
+  },
+  {
+   "s": "MA.6.3",
+   "t": "PR.4.1",
+   "type": "cross",
+   "note": "微元法（分割—近似—求和—取极限）与数学期望的定义同构"
+  },
+  {
+   "s": "APP.SS.1",
+   "t": "MA.1.1",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.SS.2",
+   "t": "MA.5.1",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.SS.2",
+   "t": "PR.3.5",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.SS.3",
+   "t": "MA.12.4",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.SS.3",
+   "t": "FUN.2",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.SS.4",
+   "t": "FUN.3",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.SS.4",
+   "t": "MA.7.3",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.SS.5",
+   "t": "FUN.4",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.SS.6",
+   "t": "MA.12.2",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.CM.1",
+   "t": "MA.12.4",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.CM.2",
+   "t": "PR.2.4",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.CM.2",
+   "t": "PR.5.2",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.CM.2",
+   "t": "NUM.7",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.CM.3",
+   "t": "INF.5",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.CM.3",
+   "t": "INF.1",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.CM.4",
+   "t": "PR.7.2",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.CM.4",
+   "t": "LA.3.3",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.MIMO.1",
+   "t": "LA.3.2",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.MIMO.1",
+   "t": "PR.4.4",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.MIMO.2",
+   "t": "LA.3.3",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.MIMO.2",
+   "t": "MAT.4",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.MIMO.2",
+   "t": "PR.4.4",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.MIMO.3",
+   "t": "MAT.2",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.MIMO.3",
+   "t": "LA.5.4",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.MIMO.4",
+   "t": "OPT.5",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.MIMO.4",
+   "t": "OPT.6",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.MIMO.4",
+   "t": "MA.9.5",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.MIMO.5",
+   "t": "MAT.7",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.MIMO.5",
+   "t": "STO.5",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.DSP.1",
+   "t": "FUN.2",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.DSP.1",
+   "t": "MA.12.4",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.DSP.2",
+   "t": "FUN.3",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.DSP.3",
+   "t": "MAT.4",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.DSP.3",
+   "t": "OPT.2",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.EST.1",
+   "t": "PR.1.4",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.EST.1",
+   "t": "PR.2.4",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.EST.2",
+   "t": "PR.7.2",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.EST.2",
+   "t": "PR.7.3",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.EST.2",
+   "t": "MAT.6",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.EST.3",
+   "t": "MA.7.3",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.EST.3",
+   "t": "STO.2",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.EST.3",
+   "t": "MAT.1",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.NET.1",
+   "t": "GRP.1",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.NET.2",
+   "t": "GRP.2",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.NET.3",
+   "t": "GRP.3",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.NET.3",
+   "t": "OPT.7",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.NET.4",
+   "t": "OPT.5",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.NET.4",
+   "t": "OPT.7",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.NET.5",
+   "t": "STO.3",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.NET.5",
+   "t": "STO.4",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.NET.5",
+   "t": "PR.2.4",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.NET.6",
+   "t": "PR.1.5",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.NET.6",
+   "t": "GRP.5",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.ML.1",
+   "t": "LA.3.3",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.ML.1",
+   "t": "OPT.2",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.ML.1",
+   "t": "PR.4.1",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.ML.2",
+   "t": "OPT.6",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.ML.2",
+   "t": "MLM.5",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.ML.2",
+   "t": "LA.5.1",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.ML.3",
+   "t": "OPT.6",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.ML.3",
+   "t": "PR.4.2",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.ML.4",
+   "t": "LA.5.4",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.ML.4",
+   "t": "MAT.2",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.ML.4",
+   "t": "PR.4.4",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.ML.5",
+   "t": "MLM.2",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.ML.5",
+   "t": "PR.7.2",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.ML.6",
+   "t": "MLM.1",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.ML.6",
+   "t": "PR.1.4",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.ML.6",
+   "t": "STO.2",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.DL.1",
+   "t": "MA.9.3",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.DL.1",
+   "t": "MAT.6",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.DL.2",
+   "t": "OPT.10",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.DL.2",
+   "t": "OPT.2",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.DL.2",
+   "t": "OPT.1",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.DL.3",
+   "t": "PR.3.5",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.DL.3",
+   "t": "MAT.6",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.DL.4",
+   "t": "LA.2.1",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.DL.4",
+   "t": "MAT.6",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.RL.1",
+   "t": "STO.2",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.RL.1",
+   "t": "OPT.2",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.DS.1",
+   "t": "PR.8.2",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.DS.1",
+   "t": "PR.7.4",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.DS.2",
+   "t": "PR.9.2",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.DS.2",
+   "t": "PR.9.3",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.DS.2",
+   "t": "PR.9.1",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.DS.3",
+   "t": "MAT.2",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.DS.3",
+   "t": "LA.5.4",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.DS.3",
+   "t": "MAT.5",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.DS.4",
+   "t": "STO.5",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.DS.4",
+   "t": "FUN.2",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.DS.5",
+   "t": "NUM.7",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.DS.5",
+   "t": "PR.5.2",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.CD.1",
+   "t": "MA.12.4",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.CD.1",
+   "t": "FUN.2",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.CD.1",
+   "t": "MAT.2",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.CD.2",
+   "t": "INF.3",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.CD.2",
+   "t": "INF.4",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.CD.2",
+   "t": "PR.4.1",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.LOC.1",
+   "t": "MAT.4",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.LOC.1",
+   "t": "OPT.2",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.LOC.1",
+   "t": "PR.7.2",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.REC.1",
+   "t": "MAT.2",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.REC.1",
+   "t": "OPT.10",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.REC.1",
+   "t": "LA.5.4",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.DS.6",
+   "t": "PR.6.3",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.DS.6",
+   "t": "PR.8.2",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.DS.6",
+   "t": "PR.7.4",
+   "type": "req",
+   "note": ""
+  },
+  {
+   "s": "APP.DS.6",
+   "t": "PR.5.2",
+   "type": "req",
+   "note": ""
+  }
+ ]
+}

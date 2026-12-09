@@ -1,0 +1,80 @@
+case_id,case_name,programme,required_point,course
+C1,MIMO 预编码矩阵优化,Communication Engineering,LA.3.2,Linear Algebra
+C1,MIMO 预编码矩阵优化,Communication Engineering,LA.3.3,Linear Algebra
+C1,MIMO 预编码矩阵优化,Communication Engineering,LA.5.4,Linear Algebra
+C1,MIMO 预编码矩阵优化,Communication Engineering,MA.9.5,Advanced Mathematics
+C1,MIMO 预编码矩阵优化,Communication Engineering,MAT.2,Matrix Analysis and Applications
+C1,MIMO 预编码矩阵优化,Communication Engineering,MAT.4,Matrix Analysis and Applications
+C1,MIMO 预编码矩阵优化,Communication Engineering,NUM.7,Numerical Methods
+C1,MIMO 预编码矩阵优化,Communication Engineering,OPT.5,Optimization Methods
+C1,MIMO 预编码矩阵优化,Communication Engineering,OPT.6,Optimization Methods
+C1,MIMO 预编码矩阵优化,Communication Engineering,PR.1.4,Probability and Statistics
+C1,MIMO 预编码矩阵优化,Communication Engineering,PR.2.4,Probability and Statistics
+C1,MIMO 预编码矩阵优化,Communication Engineering,PR.4.4,Probability and Statistics
+C1,MIMO 预编码矩阵优化,Communication Engineering,PR.5.2,Probability and Statistics
+C2,网络流量工程与拥塞控制,Network Engineering,GRP.1,Graph Theory and Network Optimization
+C2,网络流量工程与拥塞控制,Network Engineering,GRP.2,Graph Theory and Network Optimization
+C2,网络流量工程与拥塞控制,Network Engineering,GRP.3,Graph Theory and Network Optimization
+C2,网络流量工程与拥塞控制,Network Engineering,GRP.5,Graph Theory and Network Optimization
+C2,网络流量工程与拥塞控制,Network Engineering,OPT.5,Optimization Methods
+C2,网络流量工程与拥塞控制,Network Engineering,OPT.7,Optimization Methods
+C2,网络流量工程与拥塞控制,Network Engineering,PR.1.5,Probability and Statistics
+C3,深度神经网络训练,Artificial Intelligence,LA.3.3,Linear Algebra
+C3,深度神经网络训练,Artificial Intelligence,MA.9.3,Advanced Mathematics
+C3,深度神经网络训练,Artificial Intelligence,MAT.6,Matrix Analysis and Applications
+C3,深度神经网络训练,Artificial Intelligence,OPT.1,Optimization Methods
+C3,深度神经网络训练,Artificial Intelligence,OPT.10,Optimization Methods
+C3,深度神经网络训练,Artificial Intelligence,OPT.2,Optimization Methods
+C3,深度神经网络训练,Artificial Intelligence,OPT.6,Optimization Methods
+C3,深度神经网络训练,Artificial Intelligence,PR.4.1,Probability and Statistics
+C3,深度神经网络训练,Artificial Intelligence,PR.4.2,Probability and Statistics
+C4,通信系统仿真与性能评估,通信工程/数据科学,MAT.6,Matrix Analysis and Applications
+C4,通信系统仿真与性能评估,通信工程/数据科学,NUM.7,Numerical Methods
+C4,通信系统仿真与性能评估,通信工程/数据科学,PR.2.4,Probability and Statistics
+C4,通信系统仿真与性能评估,通信工程/数据科学,PR.5.2,Probability and Statistics
+C4,通信系统仿真与性能评估,通信工程/数据科学,PR.7.2,Probability and Statistics
+C4,通信系统仿真与性能评估,通信工程/数据科学,PR.7.3,Probability and Statistics
+C4,通信系统仿真与性能评估,通信工程/数据科学,PR.7.4,Probability and Statistics
+C4,通信系统仿真与性能评估,通信工程/数据科学,PR.8.2,Probability and Statistics
+C5,状态估计与卡尔曼滤波,通信工程/人工智能,LA.3.3,Linear Algebra
+C5,状态估计与卡尔曼滤波,通信工程/人工智能,MA.7.3,Advanced Mathematics
+C5,状态估计与卡尔曼滤波,通信工程/人工智能,MAT.1,Matrix Analysis and Applications
+C5,状态估计与卡尔曼滤波,通信工程/人工智能,MAT.7,Matrix Analysis and Applications
+C5,状态估计与卡尔曼滤波,通信工程/人工智能,PR.7.2,Probability and Statistics
+C5,状态估计与卡尔曼滤波,通信工程/人工智能,STO.2,Stochastic Processes
+C5,状态估计与卡尔曼滤波,通信工程/人工智能,STO.5,Stochastic Processes
+C6,图像与语音压缩编码,通信工程/数据科学,FUN.2,Complex Analysis
+C6,图像与语音压缩编码,通信工程/数据科学,INF.3,Information Theory
+C6,图像与语音压缩编码,通信工程/数据科学,INF.4,Information Theory
+C6,图像与语音压缩编码,通信工程/数据科学,LA.5.4,Linear Algebra
+C6,图像与语音压缩编码,通信工程/数据科学,MA.12.2,Advanced Mathematics
+C6,图像与语音压缩编码,通信工程/数据科学,MA.12.4,Advanced Mathematics
+C6,图像与语音压缩编码,通信工程/数据科学,MAT.2,Matrix Analysis and Applications
+C6,图像与语音压缩编码,通信工程/数据科学,MAT.5,Matrix Analysis and Applications
+C6,图像与语音压缩编码,通信工程/数据科学,PR.4.1,Probability and Statistics
+C7,无线定位与测距,Communication Engineering,LA.3.3,Linear Algebra
+C7,无线定位与测距,Communication Engineering,MAT.4,Matrix Analysis and Applications
+C7,无线定位与测距,Communication Engineering,MAT.6,Matrix Analysis and Applications
+C7,无线定位与测距,Communication Engineering,OPT.2,Optimization Methods
+C7,无线定位与测距,Communication Engineering,PR.7.2,Probability and Statistics
+C7,无线定位与测距,Communication Engineering,PR.7.3,Probability and Statistics
+C8,推荐系统隐语义模型,数据科学/人工智能,LA.5.4,Linear Algebra
+C8,推荐系统隐语义模型,数据科学/人工智能,MAT.2,Matrix Analysis and Applications
+C8,推荐系统隐语义模型,数据科学/人工智能,MAT.5,Matrix Analysis and Applications
+C8,推荐系统隐语义模型,数据科学/人工智能,OPT.10,Optimization Methods
+C8,推荐系统隐语义模型,数据科学/人工智能,PR.4.4,Probability and Statistics
+C9,网络可靠性分析,Network Engineering,GRP.5,Graph Theory and Network Optimization
+C9,网络可靠性分析,Network Engineering,PR.1.5,Probability and Statistics
+C10,排队系统与 SLA 性能评估,Network Engineering,PR.2.4,Probability and Statistics
+C10,排队系统与 SLA 性能评估,Network Engineering,STO.3,Stochastic Processes
+C10,排队系统与 SLA 性能评估,Network Engineering,STO.4,Stochastic Processes
+C11,大规模 MIMO 检测,Communication Engineering,LA.3.3,Linear Algebra
+C11,大规模 MIMO 检测,Communication Engineering,MAT.4,Matrix Analysis and Applications
+C11,大规模 MIMO 检测,Communication Engineering,MAT.7,Matrix Analysis and Applications
+C11,大规模 MIMO 检测,Communication Engineering,PR.4.4,Probability and Statistics
+C11,大规模 MIMO 检测,Communication Engineering,PR.7.2,Probability and Statistics
+C11,大规模 MIMO 检测,Communication Engineering,STO.5,Stochastic Processes
+C12,强化学习策略优化,Artificial Intelligence,OPT.1,Optimization Methods
+C12,强化学习策略优化,Artificial Intelligence,OPT.10,Optimization Methods
+C12,强化学习策略优化,Artificial Intelligence,OPT.2,Optimization Methods
+C12,强化学习策略优化,Artificial Intelligence,STO.2,Stochastic Processes
