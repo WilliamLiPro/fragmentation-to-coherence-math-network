@@ -110,7 +110,7 @@ def fig1(V, base, cands):
         Line2D([], [], color="#b2182b", lw=1.3, label="candidate selected (8)"),
     ], loc="lower center", bbox_to_anchor=(0.5, -0.10), ncol=2, fontsize=7.5, frameon=False)
     fig.subplots_adjust(left=0.02, right=0.98, top=0.98, bottom=0.10)
-    fig.savefig(OUT / "fig1_network.png", dpi=300)
+    fig.savefig(OUT / "fig1_network.png", dpi=300, metadata={"Software": None})
     plt.close(fig)
 
 
@@ -154,7 +154,7 @@ def fig2(V, base, aug):
     ax.legend(fontsize=8, frameon=False, loc="lower right")
     ax.set_title("Twelve engineering problems: 5.23 → 3.98 steps (−23.9%)", fontsize=9)
     fig.tight_layout()
-    fig.savefig(OUT / "fig2_cases.png", dpi=300)
+    fig.savefig(OUT / "fig2_cases.png", dpi=300, metadata={"Software": None})
     plt.close(fig)
 
 
