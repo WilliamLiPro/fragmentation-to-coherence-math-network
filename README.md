@@ -1,4 +1,4 @@
-# From Fragmentation to Coherence — data and code
+# From Fragmentation to Coherence
 
 Code, coded data and reliability materials for
 
@@ -9,11 +9,17 @@ Code, coded data and reliability materials for
 <a id="contents"></a>
 ## 📋 Contents
 
-- [🔍 Overview](#overview)
-- [🚀 Quick start](#quick-start)
-- [📖 Usage](#usage)
-- [📄 License](#license)
-- [📚 Citation](#citation)
+- [From Fragmentation to Coherence](#from-fragmentation-to-coherence)
+  - [📋 Contents](#-contents)
+  - [🔍 Overview](#-overview)
+  - [🚀 Quick start](#-quick-start)
+  - [📖 Usage](#-usage)
+    - [What is here](#what-is-here)
+    - [Scripts](#scripts)
+    - [Reliability study](#reliability-study)
+    - [Data notes](#data-notes)
+  - [📄 License](#-license)
+  - [📚 Citation](#-citation)
 
 <a id="overview"></a>
 ## 🔍 Overview
