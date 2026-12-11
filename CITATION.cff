@@ -9,7 +9,7 @@ abstract: >-
   reliability study.
 type: software
 license: MIT
-repository-code: "https://github.com/USERNAME/fragmentation-to-coherence-math-network"
+repository-code: "https://github.com/WilliamLiPro/fragmentation-to-coherence-math-network"
 identifiers:
   - type: doi
     value: 10.5281/zenodo.XXXXXXX
@@ -22,9 +22,8 @@ keywords:
   - network topology
   - inter-coder reliability
 authors:
-  - family-names: FAMILYNAME
-    given-names: GIVENNAME
-    affiliation: "School of Mathematics and Physics, NAME OF UNIVERSITY"
-    orcid: "https://orcid.org/0000-0000-0000-0000"
+  - names: FAMILYNAME
+    affiliation: "Fundamental Education Department, Information Support Force Engineering University"
+    orcid: "https://orcid.org/0000-0002-9337-0996"
 version: "1.0.0"
 date-released: "2026-12-09"
