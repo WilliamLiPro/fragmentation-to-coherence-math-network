@@ -10,10 +10,6 @@ abstract: >-
 type: software
 license: MIT
 repository-code: "https://github.com/WilliamLiPro/fragmentation-to-coherence-math-network"
-identifiers:
-  - type: doi
-    value: 10.5281/zenodo.XXXXXXX
-    description: Archived snapshot (to be minted on deposit)
 keywords:
   - curriculum analytics
   - knowledge graph
