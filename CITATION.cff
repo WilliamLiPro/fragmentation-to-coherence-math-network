@@ -1,25 +1,70 @@
 cff-version: 1.2.0
-message: "If you use this code or the coded knowledge graph, please cite the paper and this deposit."
-title: "From Fragmentation to Coherence: A Network-Topology Framework for Cross-Course Knowledge Links in Undergraduate Mathematics for Network and Information Engineering Programmes"
+message: "If you use the coded knowledge graph or the analysis code, please cite the paper and this deposit."
+title: "Coded knowledge graph and analysis code for a knowledge-point-level mathematics curriculum network"
 abstract: >-
-  Analysis code and expert-coded data for a knowledge-point-level network of the
-  mathematics provision of a four-programme engineering cluster: 170 knowledge
-  points, 235 dependency links, twelve engineering problems used as demand
-  sub-graphs, fourteen candidate cross-course links, and an inter-coder
-  reliability study.
+  Expert-coded, knowledge-point-level dependency network of the mathematics
+  provision of a four-programme network and information engineering cluster:
+  170 knowledge points, 235 dependency links, eleven courses, twelve engineering
+  problems used as demand sub-graphs, fourteen candidate cross-course links, and
+  the protocol and sample for the inter-coder reliability study. The repository
+  also contains the scripts that reproduce every table, figure and reported
+  number of the accompanying article. Code is released under the MIT licence;
+  data are released under CC BY 4.0. The deposit contains no personal data.
 type: software
 license: MIT
 repository-code: "https://github.com/WilliamLiPro/fragmentation-to-coherence-math-network"
+url: "https://github.com/WilliamLiPro/fragmentation-to-coherence-math-network"
+version: "1.0.0"
+date-released: "2026-12-11"
 keywords:
   - curriculum analytics
+  - course-prerequisite network
+  - curriculum coherence
+  - engineering mathematics
   - knowledge graph
-  - mathematics education
-  - engineering education
+  - knowledge space theory
   - network topology
   - inter-coder reliability
 authors:
-  - names: FAMILYNAME
-    affiliation: "Fundamental Education Department, Information Support Force Engineering University"
+  - family-names: Li
+    given-names: Weipeng
     orcid: "https://orcid.org/0000-0002-9337-0996"
-version: "1.0.0"
-date-released: "2026-12-09"
+    affiliation: "Fundamental Education Department, Information Support Force Engineering University, Wuhan 430056, China"
+    email: liweipeng@nudt.edu.cn
+  - family-names: Qi
+    given-names: Xinshe
+    affiliation: "Fundamental Education Department, Information Support Force Engineering University, Wuhan 430056, China"
+    email: tyqxs@163.com
+  - family-names: Wang
+    given-names: Xin
+    affiliation: "Fundamental Education Department, Information Support Force Engineering University, Wuhan 430056, China"
+    email: 39652970@qq.com
+# Add the archived-snapshot DOI after the Zenodo deposit is created, e.g.
+# identifiers:
+#   - type: doi
+#     value: 10.5281/zenodo.XXXXXXX
+#     description: "Archived snapshot of version 1.0.0"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Li
+      given-names: Weipeng
+      orcid: "https://orcid.org/0000-0002-9337-0996"
+      affiliation: "Fundamental Education Department, Information Support Force Engineering University, Wuhan 430056, China"
+    - family-names: Qi
+      given-names: Xinshe
+      affiliation: "Fundamental Education Department, Information Support Force Engineering University, Wuhan 430056, China"
+    - family-names: Wang
+      given-names: Xin
+      affiliation: "Fundamental Education Department, Information Support Force Engineering University, Wuhan 430056, China"
+  title: "From Fragmentation to Coherence: A Network-Topology Framework for Cross-Course Knowledge Links in Undergraduate Mathematics for Network and Information Engineering Programmes"
+  journal: "Education Sciences"
+  publisher:
+    name: MDPI
+  year: 2026
+  # Fill these in once the article is accepted or published:
+  # doi: 10.3390/educsciXXXXXXXX
+  # volume: 16
+  # issue: 1
+  # start: 1
+  # end: 23

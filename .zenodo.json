@@ -1,0 +1,36 @@
+{
+  "title": "Coded knowledge graph and analysis code for a knowledge-point-level mathematics curriculum network",
+  "upload_type": "dataset",
+  "description": "<p>Expert-coded, knowledge-point-level dependency network of the mathematics provision of a four-programme network and information engineering cluster, together with the analysis code used in the accompanying article.</p><p><b>Contents.</b> 170 knowledge points across eleven courses; 235 expert-coded dependency links; the four programme sub-graphs induced by each programme's own course selection; twelve engineering problems with their demand knowledge points and per-problem topological distances; fourteen candidate dependency links, eight of which are selected under a four-teaching-hour budget; and the protocol, stratified sample and coded labels of the inter-coder reliability study (three coders, 60 node pairs, Fleiss&rsquo; &kappa; reported in the article). The scripts reproduce every table, figure and reported number, and <code>run_all.py</code> re-runs the whole pipeline in about twenty seconds.</p><p><b>Licences.</b> Code is released under the MIT licence; data under CC BY 4.0. The deposit contains no personal data: coders are identified only by index.</p>",
+  "creators": [
+    {
+      "name": "Li, Weipeng",
+      "affiliation": "Fundamental Education Department, Information Support Force Engineering University, Wuhan 430056, China",
+      "orcid": "0000-0002-9337-0996"
+    },
+    {
+      "name": "Qi, Xinshe",
+      "affiliation": "Fundamental Education Department, Information Support Force Engineering University, Wuhan 430056, China"
+    },
+    {
+      "name": "Wang, Xin",
+      "affiliation": "Fundamental Education Department, Information Support Force Engineering University, Wuhan 430056, China"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "version": "1.0.0",
+  "publication_date": "2026-12-11",
+  "keywords": [
+    "curriculum analytics",
+    "course-prerequisite network",
+    "curriculum coherence",
+    "engineering mathematics",
+    "knowledge graph",
+    "knowledge space theory",
+    "network topology",
+    "inter-coder reliability"
+  ],
+  "notes": "Add the article DOI to related_identifiers once the article is accepted, and mint the archived-snapshot DOI on the Zenodo record page; both must then be copied into CITATION.cff and into the Data Availability statement of the manuscript."
+}
